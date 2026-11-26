@@ -1,5 +1,5 @@
 // Peças 3D só deste reel (pessoa, coqueiro, barco, sobrado, régua de maré, corais, textura da Lua).
-// Todas usam mat()/solido() do motor, então ganham as duas aparências (real / e se).
+// Todas usam mat()/solido() do motor, entêo ganham as duas aparências (real / e se).
 import { THREE, D2R, rng, COR, mat, solido } from '../motor/base.js';
 
 const DS = { side: THREE.DoubleSide };
@@ -56,9 +56,9 @@ export function coqueiro(h = 7, curva = 1.6, seed = 1) {
   return g;
 }
 
-// ------------------------------------------------------------- barco de pesca de madeira (casco de verdade, não caixa)
+// ------------------------------------------------------------- barco de pesca de madeira (casco de verdade, nêo caixa)
 function casco(L = 6, B = 1.9, D = 1.0) {
-  // seções ao longo do comprimento; cada seção é um "U" que afina na proa e na popa
+  // seções ao longo do comprimento; cada seçêo é um "U" que afina na proa e na popa
   const pos = [], idx = [], nL = 16, nU = 8;
   for (let i = 0; i <= nL; i++) {
     const u = i / nL, x = (u - 0.5) * L;
@@ -85,7 +85,7 @@ export function barco({ L = 6, cor = 0x2f6fa8, faixa = 0xe9e4d8, vela = 0xb5452f
   return g;
 }
 
-// ------------------------------------------------------------- sobrado colonial de São Luís (fachada pintada em textura)
+// ------------------------------------------------------------- sobrado colonial de Sêo Luís (fachada pintada em textura)
 export function sobrado(w = 7, h = 9, base = '#3b6ea5', azulejo = false, seed = 1) {
   const r = rng(seed), c = document.createElement('canvas'); c.width = 512; c.height = Math.round(512 * h / w);
   const g = c.getContext('2d'); g.fillStyle = base; g.fillRect(0, 0, c.width, c.height);

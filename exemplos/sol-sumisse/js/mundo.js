@@ -45,7 +45,7 @@ function hora(s) {
   if (s < 86400) return `${Math.floor(s / 3600)}h${p2((s % 3600) / 60)}`;
   const d = Math.floor(s / 86400 + 1e-6); return d === 1 ? '1 dia' : `${d} dias`;
 }
-// variação da temperatura média (ESTIMATIVA, F9): 0 → −20 °C por dia, no começo
+// variaçêo da temperatura média (ESTIMATIVA, F9): 0 → −20 °C por dia, no começo
 const QUEDA = [palavra('esfria', 'vinte') - 0.1, palavra('esfria', 'dia') + 0.4];
 const dT = (t) => -20 * io(ramp(t, ...QUEDA)) * (1 - io(ramp(t, F.silencio.fim - 0.7, F.volta.ini)));
 
@@ -259,7 +259,7 @@ const geloU = { lim: { value: 1.2 }, op: { value: 0 } };
 const geloG = new THREE.Mesh(new THREE.SphereGeometry(RG * 1.006, 128, 64), new THREE.ShaderMaterial({
   transparent: true, depthWrite: false, uniforms: geloU,
   vertexShader: 'varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
-  // o gelo desce dos polos para o equador; borda irregular (só função da posição, nada aleatório)
+  // o gelo desce dos polos para o equador; borda irregular (só funçêo da posiçêo, nada aleatório)
   fragmentShader: 'uniform float lim, op; varying vec3 p; void main(){ float n = 0.025*sin(p.x*11.0+p.z*7.0)+0.015*sin(p.z*19.0-p.y*9.0); float a = smoothstep(lim-0.06, lim+0.06, abs(p.y)+n); gl_FragColor = vec4(mix(vec3(0.80,0.90,1.0), vec3(0.95,0.98,1.0), abs(p.y)), a*op); }',
 }));
 giro.add(geloG);

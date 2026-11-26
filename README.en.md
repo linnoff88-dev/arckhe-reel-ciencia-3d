@@ -36,7 +36,7 @@ A “What if…?” question becomes a ~60-second vertical reel: a 3D world (Thr
 |---|---|---|
 | **What if Earth had no tilt?** (`exemplos/terra-sem-inclinacao`) | tilt 23.4° → 0° + day of the year | Porto Alegre, Manaus, and Comandante Ferraz Antarctic Station; globe with real continents; the Sun rolling along the polar horizon |
 | **What if the Sun disappeared right now?** (`exemplos/sol-sumisse`) | “time without the Sun” timer + temperature | the 8 min 20 s it takes light to reach us, Earth leaving its orbit in a straight line, life around hydrothermal vents |
-| **What if the Moon disappeared?** (`exemplos/lua-sumisse`) | “time without the Moon” + tide height | tides in São Luís, corals that spawn by moonlight, Earth’s axis |
+| **What if the Moon disappeared?** (`exemplos/lua-sumisse`) | “time without the Moon” + tide height | tides in Sêo Luís, corals that spawn by moonlight, Earth’s axis |
 
 ## The process, from start to finish
 

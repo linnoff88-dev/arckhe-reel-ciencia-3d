@@ -1,61 +1,61 @@
-﻿# reel-ciencia-3d â€” reels de ciÃªncia "E seâ€¦?" feitos sÃ³ com cÃ³digo
+ï»¿# reel-ciencia-3d ê¢â¬â reels de ciêÂªncia "E seê¢â¬Â¦?" feitos sêÂ³ com cêÂ³digo
 
-[![CiÃªncia em cÃ³digo â€” reels E seâ€¦? em 3D](guia/assets/banner.jpg)](https://inematds.github.io/reel-ciencia-3d/guia/)
+[![CiêÂªncia em cêÂ³digo ê¢â¬â reels E seê¢â¬Â¦? em 3D](guia/assets/banner.jpg)](https://inematds.github.io/reel-ciencia-3d/guia/)
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-## O que Ã©
+## O que êÂ©
 
-O reel-ciencia-3d Ã© um kit com uma skill para o Claude Code: transforma uma pergunta como "E se a Terra nÃ£o tivesse inclinaÃ§Ã£o?" num vÃ­deo vertical de cerca de 60 segundos para Reels, Shorts e TikTok. Serve para professor, divulgador e criador que quer vÃ­deo de ciÃªncia sem errar nÃºmero. Tudo Ã© feito com cÃ³digo (HyperFrames para o vÃ­deo, Three.js para o 3D), cada nÃºmero aparece com a fonte, a voz Ã© gerada no seu computador e o reel volta ao comeÃ§o sem emenda. VocÃª precisa de Node.js, ffmpeg e do Claude Code.
+O reel-ciencia-3d êÂ© um kit com uma skill para o Claude Code: transforma uma pergunta como "E se a Terra nêÂ£o tivesse inclinaêÂ§êÂ£o?" num vêÂ­deo vertical de cerca de 60 segundos para Reels, Shorts e TikTok. Serve para professor, divulgador e criador que quer vêÂ­deo de ciêÂªncia sem errar nêÂºmero. Tudo êÂ© feito com cêÂ³digo (HyperFrames para o vêÂ­deo, Three.js para o 3D), cada nêÂºmero aparece com a fonte, a voz êÂ© gerada no seu computador e o reel volta ao comeêÂ§o sem emenda. VocêÂª precisa de Node.js, ffmpeg e do Claude Code.
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/reel-ciencia-3d/guia/**
 
-## Como Ã©
+## Como êÂ©
 
-Uma pergunta "E seâ€¦?" vira um reel vertical de ~60 s: mundo 3D (Three.js) dentro do HyperFrames, cada nÃºmero com a fonte na tela, voz gerada no seu computador presa Ã  palavra, mÃºsica feita em cÃ³digo e o Ãºltimo quadro igual ao primeiro (o reel volta ao comeÃ§o sem emenda). Nenhuma imagem ou vÃ­deo desenhado por IA. Render grÃ¡tis, no seu computador.
+Uma pergunta "E seê¢â¬Â¦?" vira um reel vertical de ~60 s: mundo 3D (Three.js) dentro do HyperFrames, cada nêÂºmero com a fonte na tela, voz gerada no seu computador presa êÂ  palavra, mêÂºsica feita em cêÂ³digo e o êÂºltimo quadro igual ao primeiro (o reel volta ao comeêÂ§o sem emenda). Nenhuma imagem ou vêÂ­deo desenhado por IA. Render grêÂ¡tis, no seu computador.
 
-**Por que cÃ³digo e nÃ£o IA de vÃ­deo:** ciÃªncia pede nÃºmero exato. Um modelo de vÃ­deo erra rÃ³tulo, muda o grÃ¡fico de uma cena para a outra e cada conserto custa crÃ©dito. Com cÃ³digo, o nÃºmero na tela Ã© o que vocÃª digitou, o visual Ã© o mesmo em todo reel, e um erro se conserta numa linha, com render de novo de graÃ§a.
+**Por que cêÂ³digo e nêÂ£o IA de vêÂ­deo:** ciêÂªncia pede nêÂºmero exato. Um modelo de vêÂ­deo erra rêÂ³tulo, muda o grêÂ¡fico de uma cena para a outra e cada conserto custa crêÂ©dito. Com cêÂ³digo, o nêÂºmero na tela êÂ© o que vocêÂª digitou, o visual êÂ© o mesmo em todo reel, e um erro se conserta numa linha, com render de novo de graêÂ§a.
 
 ## O que vem no kit
 
-| Pasta | O quÃª |
+| Pasta | O quêÂª |
 |---|---|
-| `SKILL.md` | A skill para Claude Code / Codex: o processo de 14 passos e as peÃ§as do motor |
+| `SKILL.md` | A skill para Claude Code / Codex: o processo de 14 passos e as peêÂ§as do motor |
 | `STYLE.md` | O visual INEMA dos reels (cores, fontes, lugar de cada coisa, movimento, som, proibidos) |
-| `prompts/` | O cartÃ£o de pedido (cole e troque a pergunta) e 8 decisÃµes curtas |
-| `checklists/` | Fatos Â· julgar os quadros (3 perguntas) Â· antes de publicar |
-| `motor/` | `base.js` (duas aparÃªncias, cÃ©u, globo com continentes reais, rÃ³tulos, legenda, cartÃµes), `reel.css`, fontes, three.js, contornos Natural Earth |
-| `ferramentas/` | `voz.py` (voz local + tempo de cada palavra), `montar.py` (relÃ³gio do reel e legenda), `mezcla.py` (mÃºsica em cÃ³digo + mistura), `preparar.py`, `checar-leitura.mjs` (tempo de leitura de cada texto; o mesmo do video-codigo) |
-| `exemplos/` | 3 reels completos, cada um com `fatos.md`, `roteiro.json`, `index.html`, `js/mundo.js`, voz e som prontos (renderize com `npx hyperframes render`; versÃ£o leve dos MP4 em `guia/assets/`) |
+| `prompts/` | O cartêÂ£o de pedido (cole e troque a pergunta) e 8 decisêÂµes curtas |
+| `checklists/` | Fatos êÂ· julgar os quadros (3 perguntas) êÂ· antes de publicar |
+| `motor/` | `base.js` (duas aparêÂªncias, cêÂ©u, globo com continentes reais, rêÂ³tulos, legenda, cartêÂµes), `reel.css`, fontes, three.js, contornos Natural Earth |
+| `ferramentas/` | `voz.py` (voz local + tempo de cada palavra), `montar.py` (relêÂ³gio do reel e legenda), `mezcla.py` (mêÂºsica em cêÂ³digo + mistura), `preparar.py`, `checar-leitura.mjs` (tempo de leitura de cada texto; o mesmo do video-codigo) |
+| `exemplos/` | 3 reels completos, cada um com `fatos.md`, `roteiro.json`, `index.html`, `js/mundo.js`, voz e som prontos (renderize com `npx hyperframes render`; versêÂ£o leve dos MP4 em `guia/assets/`) |
 
 ## Os 3 exemplos
 
 | Reel | Aparelho | O que tem de diferente |
 |---|---|---|
-| **E se a Terra nÃ£o tivesse inclinaÃ§Ã£o?** (`exemplos/terra-sem-inclinacao`) | inclinaÃ§Ã£o 23,4Â° â†’ 0Â° + dia do ano | Porto Alegre, Manaus e a EstaÃ§Ã£o AntÃ¡rtica Comandante Ferraz; globo com os continentes reais; o Sol rolando no horizonte do polo |
-| **E se o Sol sumisse agora?** (`exemplos/sol-sumisse`) | cronÃ´metro "tempo sem Sol" + temperatura | os 8 min 20 s da luz, a Terra saindo da Ã³rbita em linha reta, a vida nas fontes hidrotermais |
-| **E se a Lua sumisse?** (`exemplos/lua-sumisse`) | "sem Lua hÃ¡" + altura da marÃ© | marÃ©s de SÃ£o LuÃ­s, corais que desovam pela Lua, o eixo da Terra |
+| **E se a Terra nêÂ£o tivesse inclinaêÂ§êÂ£o?** (`exemplos/terra-sem-inclinacao`) | inclinaêÂ§êÂ£o 23,4êÂ° ê¢â â 0êÂ° + dia do ano | Porto Alegre, Manaus e a EstaêÂ§êÂ£o AntêÂ¡rtica Comandante Ferraz; globo com os continentes reais; o Sol rolando no horizonte do polo |
+| **E se o Sol sumisse agora?** (`exemplos/sol-sumisse`) | cronêÂ´metro "tempo sem Sol" + temperatura | os 8 min 20 s da luz, a Terra saindo da êÂ³rbita em linha reta, a vida nas fontes hidrotermais |
+| **E se a Lua sumisse?** (`exemplos/lua-sumisse`) | "sem Lua hêÂ¡" + altura da marêÂ© | marêÂ©s de SêÂ£o LuêÂ­s, corais que desovam pela Lua, o eixo da Terra |
 
-## O processo, do inÃ­cio ao fim
+## O processo, do inêÂ­cio ao fim
 
-ðŸ§  = vocÃª (o diretor) Â· ðŸ¤– = Claude Code Â· âš™ï¸ = script
+ê°Å¸Â§Â  = vocêÂª (o diretor) êÂ· ê°Å¸Â¤â = Claude Code êÂ· ê¢Å¡â¢ê¯Â¸Â = script
 
-1. ðŸ§  Escolha a pergunta e a Ãºnica resposta que o reel tem que provar.
-2. ðŸ¤– **Fatos primeiro:** `exemplos/<id>/fatos.md`, fonte por nÃºmero. Sem fonte, fica de fora.
-3. ðŸ¤–â†’ðŸ§  Roteiro de 8â€“10 batidas em escala crescente (`roteiro.json`). VocÃª aprova.
-4. âš™ï¸ Voz: `python3 ferramentas/voz.py --projeto exemplos/<id> exemplos/<id>/roteiro.json`
-5. âš™ï¸ RelÃ³gio e legenda: `python3 ferramentas/montar.py --projeto exemplos/<id>`
-6. âš™ï¸ MÃºsica e mistura: `python3 ferramentas/mezcla.py --projeto exemplos/<id> --id <rid> --musica tranquila` (`<rid>` = o `"id"` do roteiro.json)
-7. ðŸ¤– PÃ¡gina e mundo 3D (`index.html`, `js/mundo.js`) a partir de um exemplo, copiados antes do passo 4: `mkdir -p exemplos/<id>/js && cp exemplos/terra-sem-inclinacao/{index.html,hyperframes.json,package.json,roteiro.json} exemplos/<id>/ && cp exemplos/terra-sem-inclinacao/js/mundo.js exemplos/<id>/js/` (nÃ£o copie o `js/tempos.js`: ele Ã© gerado pelo `montar.py`).
-8. âš™ï¸ `python3 ferramentas/preparar.py --projeto exemplos/<id>`
-9. âš™ï¸ `npx hyperframes check` â†’ 0 erros.
-10. âš™ï¸ **Tempo de leitura:** `node ferramentas/checar-leitura.mjs --project exemplos/<id> --step 0.1` (ou `preparar.py --leitura`) â†’ 0 = todo cartÃ£o, fonte e dado fica na tela o tempo de ser lido (1 s + 0,3 s por palavra, mÃ­nimo 1,5 s). Contador que muda a cada quadro (o aparelho) conta como uma peÃ§a sÃ³; data/mÃªs que muda: marque o bloco com `data-leitura="contador"`. A legenda `#leg` fica de fora (Ã© presa Ã  voz). RÃ³tulos 3D desenhados no WebGL nÃ£o sÃ£o lidos â€” exponha `window.TEXTOS(t)` se quiser conferi-los. Precisa do Playwright: `bash ~/projetos/video-codigo/scripts/preparar-entorno.sh` (instala em `~/.cache`, sem sudo) ou `VIDEO_NODE_MODULES=/pasta/node_modules`.
-11. ðŸ¤– Uma imagem parada por cena: `npx hyperframes snapshot --at <tempos> --no-end -o stills`
-12. ðŸ§  Julgue com as 3 perguntas (`checklists/julgar-quadros.md`); peÃ§a **uma mudanÃ§a por vez**.
-13. âš™ï¸ Render: `npx hyperframes render --output renders/<id>.mp4` (~5 min para 65 s).
-14. ðŸ¤–+ðŸ§  Julgue o MP4 de verdade e passe o `checklists/antes-de-publicar.md`.
+1. ê°Å¸Â§Â  Escolha a pergunta e a êÂºnica resposta que o reel tem que provar.
+2. ê°Å¸Â¤â **Fatos primeiro:** `exemplos/<id>/fatos.md`, fonte por nêÂºmero. Sem fonte, fica de fora.
+3. ê°Å¸Â¤âê¢â âê°Å¸Â§Â  Roteiro de 8ê¢â¬â10 batidas em escala crescente (`roteiro.json`). VocêÂª aprova.
+4. ê¢Å¡â¢ê¯Â¸Â Voz: `python3 ferramentas/voz.py --projeto exemplos/<id> exemplos/<id>/roteiro.json`
+5. ê¢Å¡â¢ê¯Â¸Â RelêÂ³gio e legenda: `python3 ferramentas/montar.py --projeto exemplos/<id>`
+6. ê¢Å¡â¢ê¯Â¸Â MêÂºsica e mistura: `python3 ferramentas/mezcla.py --projeto exemplos/<id> --id <rid> --musica tranquila` (`<rid>` = o `"id"` do roteiro.json)
+7. ê°Å¸Â¤â PêÂ¡gina e mundo 3D (`index.html`, `js/mundo.js`) a partir de um exemplo, copiados antes do passo 4: `mkdir -p exemplos/<id>/js && cp exemplos/terra-sem-inclinacao/{index.html,hyperframes.json,package.json,roteiro.json} exemplos/<id>/ && cp exemplos/terra-sem-inclinacao/js/mundo.js exemplos/<id>/js/` (nêÂ£o copie o `js/tempos.js`: ele êÂ© gerado pelo `montar.py`).
+8. ê¢Å¡â¢ê¯Â¸Â `python3 ferramentas/preparar.py --projeto exemplos/<id>`
+9. ê¢Å¡â¢ê¯Â¸Â `npx hyperframes check` ê¢â â 0 erros.
+10. ê¢Å¡â¢ê¯Â¸Â **Tempo de leitura:** `node ferramentas/checar-leitura.mjs --project exemplos/<id> --step 0.1` (ou `preparar.py --leitura`) ê¢â â 0 = todo cartêÂ£o, fonte e dado fica na tela o tempo de ser lido (1 s + 0,3 s por palavra, mêÂ­nimo 1,5 s). Contador que muda a cada quadro (o aparelho) conta como uma peêÂ§a sêÂ³; data/mêÂªs que muda: marque o bloco com `data-leitura="contador"`. A legenda `#leg` fica de fora (êÂ© presa êÂ  voz). RêÂ³tulos 3D desenhados no WebGL nêÂ£o sêÂ£o lidos ê¢â¬â exponha `window.TEXTOS(t)` se quiser conferi-los. Precisa do Playwright: `bash ~/projetos/video-codigo/scripts/preparar-entorno.sh` (instala em `~/.cache`, sem sudo) ou `VIDEO_NODE_MODULES=/pasta/node_modules`.
+11. ê°Å¸Â¤â Uma imagem parada por cena: `npx hyperframes snapshot --at <tempos> --no-end -o stills`
+12. ê°Å¸Â§Â  Julgue com as 3 perguntas (`checklists/julgar-quadros.md`); peêÂ§a **uma mudanêÂ§a por vez**.
+13. ê¢Å¡â¢ê¯Â¸Â Render: `npx hyperframes render --output renders/<id>.mp4` (~5 min para 65 s).
+14. ê°Å¸Â¤â+ê°Å¸Â§Â  Julgue o MP4 de verdade e passe o `checklists/antes-de-publicar.md`.
 
 ## Instalar
 
@@ -65,8 +65,8 @@ bash instalar.sh            # liga a skill no Claude Code/Codex e testa o HyperF
 ```
 
 Precisa de: Node.js 22+, ffmpeg, Python 3 com numpy (`python3 -m pip install numpy`), Claude Code (ou Codex). O HyperFrames baixa sozinho na primeira vez (`npx hyperframes doctor` diz o que falta).
-Voz local (opcional): o `voz.py` usa o Chatterbox (gera a fala a partir de ~15 s da sua voz) e o Whisper (marca o tempo de cada palavra), do [inemavox](https://github.com/inematds/inemavox). VariÃ¡veis: `INEMAVOX_DIR` (pasta do inemavox), `CHATTERBOX_PYTHON` (o Python do ambiente do Chatterbox), `VC_VOZ=/caminho/sua-voz.wav`.
-Sem voz local: `python3 ferramentas/montar.py --projeto exemplos/<id> --sem-voz` estima o tempo de cada palavra pelo texto, e `mezcla.py --duracao <fim>` faz sÃ³ a mÃºsica; o reel sai com legenda e mÃºsica.
+Voz local (opcional): o `voz.py` usa o Chatterbox (gera a fala a partir de ~15 s da sua voz) e o Whisper (marca o tempo de cada palavra), do [inemavox](https://github.com/inematds/inemavox). VariêÂ¡veis: `INEMAVOX_DIR` (pasta do inemavox), `CHATTERBOX_PYTHON` (o Python do ambiente do Chatterbox), `VC_VOZ=/caminho/sua-voz.wav`.
+Sem voz local: `python3 ferramentas/montar.py --projeto exemplos/<id> --sem-voz` estima o tempo de cada palavra pelo texto, e `mezcla.py --duracao <fim>` faz sêÂ³ a mêÂºsica; o reel sai com legenda e mêÂºsica.
 
 Para renderizar um exemplo pronto:
 ```bash
@@ -76,21 +76,21 @@ npx hyperframes render --output renders/teste.mp4
 ```
 
 ## Custos
-Render: R$ 0 (no seu computador). Voz e mÃºsica: R$ 0 (locais). Claude: o seu plano.
+Render: R$ 0 (no seu computador). Voz e mêÂºsica: R$ 0 (locais). Claude: o seu plano.
 
-## LicenÃ§as
-CÃ³digo do kit: MIT. three.js: MIT (`motor/lib/LICENSE-three.js.txt`). Contornos dos continentes: Natural Earth (domÃ­nio pÃºblico). Fontes Sora, Inter, JetBrains Mono, Montserrat: SIL OFL (`motor/fontes/OFL.txt`). HyperFrames (Apache 2.0) e GSAP sÃ£o baixados pelas ferramentas.
+## LicenêÂ§as
+CêÂ³digo do kit: MIT. three.js: MIT (`motor/lib/LICENSE-three.js.txt`). Contornos dos continentes: Natural Earth (domêÂ­nio pêÂºblico). Fontes Sora, Inter, JetBrains Mono, Montserrat: SIL OFL (`motor/fontes/OFL.txt`). HyperFrames (Apache 2.0) e GSAP sêÂ£o baixados pelas ferramentas.
 
-Feito pelo INEMA â€” conteÃºdo aberto e gratuito em [inema.club](https://inema.club).
+Feito pelo INEMA ê¢â¬â conteêÂºdo aberto e gratuito em [inema.club](https://inema.club).
 
 ## Self-learning
-Quando algo der errado ao usar o kit, anote a liÃ§Ã£o como uma linha no topo de `FALHAS.md`.
+Quando algo der errado ao usar o kit, anote a liêÂ§êÂ£o como uma linha no topo de `FALHAS.md`.
 
 ## Lessons
-- AparÃªncia E SE escura demais: usar luz prÃ³pria (`emissive`) nos materiais; preto nÃ£o Ã© "planta tÃ©cnica".
-- Em 9:16 a largura visÃ­vel Ã© pequena: globo de raio 3 com fov 36 pede cÃ¢mera a 17â€“20 unidades.
-- TÃ­tulo no quadro 0: `data-de="0"`; nÃºmero puro em `data-ate` Ã© tempo, nÃ£o nome de frase.
+- AparêÂªncia E SE escura demais: usar luz prêÂ³pria (`emissive`) nos materiais; preto nêÂ£o êÂ© "planta têÂ©cnica".
+- Em 9:16 a largura visêÂ­vel êÂ© pequena: globo de raio 3 com fov 36 pede cêÂ¢mera a 17ê¢â¬â20 unidades.
+- TêÂ­tulo no quadro 0: `data-de="0"`; nêÂºmero puro em `data-ate` êÂ© tempo, nêÂ£o nome de frase.
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto  - ARCKHÉe

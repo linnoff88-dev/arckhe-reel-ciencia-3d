@@ -54,7 +54,7 @@
   {
    "id": "titulo",
    "bloque": "b0",
-   "texto": "E se a Terra não tivesse inclinação?",
+   "texto": "E se a Terra nêo tivesse inclinaçêo?",
    "inicio": 0.0,
    "fin": 1.78
   },
@@ -82,35 +82,35 @@
   {
    "id": "poa2",
    "bloque": "b2",
-   "texto": "Sem a inclinação, os dois teriam doze.",
+   "texto": "Sem a inclinaçêo, os dois teriam doze.",
    "inicio": 18.947,
    "fin": 21.777
   },
   {
    "id": "manaus",
    "bloque": "b3",
-   "texto": "Manaus já vive quase assim. Perto do equador, o dia quase não muda.",
+   "texto": "Manaus já vive quase assim. Perto do equador, o dia quase nêo muda.",
    "inicio": 22.237,
    "fin": 27.097
   },
   {
    "id": "ferraz",
    "bloque": "b4",
-   "texto": "Na estação brasileira da Antártida, junho tem cerca de cinco horas de luz. Dezembro, quase vinte.",
+   "texto": "Na estaçêo brasileira da Antártida, junho tem cerca de cinco horas de luz. Dezembro, quase vinte.",
    "inicio": 27.727,
    "fin": 34.677
   },
   {
    "id": "ferraz2",
    "bloque": "b4",
-   "texto": "Sem inclinação, doze horas, o ano inteiro.",
+   "texto": "Sem inclinaçêo, doze horas, o ano inteiro.",
    "inicio": 34.907,
    "fin": 37.707
   },
   {
    "id": "planeta",
    "bloque": "b5",
-   "texto": "No planeta todo, não haveria verão nem inverno.",
+   "texto": "No planeta todo, nêo haveria verêo nem inverno.",
    "inicio": 38.337,
    "fin": 41.937
   },
@@ -131,7 +131,7 @@
   {
    "id": "jupiter",
    "bloque": "b7",
-   "texto": "Júpiter vive quase assim. Inclinado só três graus, ele quase não tem estações.",
+   "texto": "Júpiter vive quase assim. Inclinado só três graus, ele quase nêo tem estações.",
    "inicio": 54.177,
    "fin": 59.477
   },
@@ -169,7 +169,7 @@
    "frase": "titulo"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 0.58,
    "fin": 0.82,
    "frase": "titulo"
@@ -181,7 +181,7 @@
    "frase": "titulo"
   },
   {
-   "texto": "inclinação?",
+   "texto": "inclinaçêo?",
    "inicio": 1.2,
    "fin": 1.78,
    "frase": "titulo"
@@ -415,7 +415,7 @@
    "frase": "poa2"
   },
   {
-   "texto": "inclinação,",
+   "texto": "inclinaçêo,",
    "inicio": 19.307,
    "fin": 19.747,
    "frase": "poa2"
@@ -511,7 +511,7 @@
    "frase": "manaus"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 26.337,
    "fin": 26.617,
    "frase": "manaus"
@@ -529,7 +529,7 @@
    "frase": "ferraz"
   },
   {
-   "texto": "estação",
+   "texto": "estaçêo",
    "inicio": 27.847,
    "fin": 28.267,
    "frase": "ferraz"
@@ -625,7 +625,7 @@
    "frase": "ferraz2"
   },
   {
-   "texto": "inclinação,",
+   "texto": "inclinaçêo,",
    "inicio": 35.127,
    "fin": 35.867,
    "frase": "ferraz2"
@@ -679,7 +679,7 @@
    "frase": "planeta"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 39.337,
    "fin": 39.957,
    "frase": "planeta"
@@ -691,7 +691,7 @@
    "frase": "planeta"
   },
   {
-   "texto": "verão",
+   "texto": "verêo",
    "inicio": 40.517,
    "fin": 40.937,
    "frase": "planeta"
@@ -967,7 +967,7 @@
    "frase": "jupiter"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 58.357,
    "fin": 58.617,
    "frase": "jupiter"

@@ -66,7 +66,7 @@
   {
    "id": "nada",
    "bloque": "b1",
-   "texto": "Por cerca de oito minutos e vinte segundos, você não perceberia nada.",
+   "texto": "Por cerca de oito minutos e vinte segundos, você nêo perceberia nada.",
    "inicio": 1.87,
    "fin": 5.95
   },
@@ -157,7 +157,7 @@
   {
    "id": "fontes",
    "bloque": "b8",
-   "texto": "Mas no fundo do mar, nas fontes hidrotermais, micróbios vivem de química, não de luz.",
+   "texto": "Mas no fundo do mar, nas fontes hidrotermais, micróbios vivem de química, nêo de luz.",
    "inicio": 53.824,
    "fin": 60.064
   },
@@ -268,7 +268,7 @@
    "frase": "nada"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 4.83,
    "fin": 5.07,
    "frase": "nada"
@@ -1048,7 +1048,7 @@
    "frase": "fontes"
   },
   {
-   "texto": "não",
+   "texto": "nêo",
    "inicio": 59.264,
    "fin": 59.644,
    "frase": "fontes"

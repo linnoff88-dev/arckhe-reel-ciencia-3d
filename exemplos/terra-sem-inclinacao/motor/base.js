@@ -1,4 +1,4 @@
-// Motor comum dos reels "E se…?" — tudo é função do tempo (evento hf-seek do HyperFrames).
+// Motor comum dos reels "E se…?" — tudo é funçêo do tempo (evento hf-seek do HyperFrames).
 // Duas aparências dos mesmos objetos 3D: REAL (o mundo de hoje) e E-SE (planta técnica escura),
 // misturadas por um único número m (0 = real, 1 = e-se). Uma só cor quente: o amarelo INEMA, na coisa principal.
 import * as THREE from 'three';
@@ -98,7 +98,7 @@ export function globo(R = 3) {
   grupo.userData.set = (m) => { real.material.opacity = 1; ese.material.opacity = m; ese.visible = m > 0.001; };
   return grupo;
 }
-// posição de (lat, lon) na superfície de uma esfera de raio R (mesma convenção da textura: lon 0 em +z)
+// posiçêo de (lat, lon) na superfície de uma esfera de raio R (mesma convençêo da textura: lon 0 em +z)
 export function noGlobo(lat, lon, R) {
   const la = lat * D2R, lo = lon * D2R;
   return v3(R * Math.cos(la) * Math.sin(lo), R * Math.sin(la), R * Math.cos(la) * Math.cos(lo));
@@ -168,7 +168,7 @@ export function cartoes(t, F, B) {
   }
 }
 
-// ------------------------------------------------------------- ligação com o HyperFrames
+// ------------------------------------------------------------- ligaçêo com o HyperFrames
 export function ligar(nome, renderAt, fontes = ['800 40px Sora', '700 40px "JetBrains Mono"', '900 40px Montserrat']) {
   window.addEventListener('hf-seek', (e) => renderAt(e.detail.time));
   window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};

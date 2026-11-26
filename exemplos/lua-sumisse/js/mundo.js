@@ -1,6 +1,6 @@
 // "E se a Lua sumisse?" — o mundo 3D do reel, desenhado só a partir do tempo do vídeo.
 // Fatos: fatos.md (F1, F1b, F2, F3, F3c, F4, F4c, F5, F5b, F6, F8). Escala crescente:
-// você na praia → a noite sem Lua → a maré em São Luís → os corais → o planeta (marés) → o eixo → Terra e Lua em escala → a volta.
+// você na praia → a noite sem Lua → a maré em Sêo Luís → os corais → o planeta (marés) → o eixo → Terra e Lua em escala → a volta.
 // Aparência REAL = hoje, com a Lua. Aparência E SE (planta azul) = sem a Lua. Amarelo = só a Lua e os números.
 import {
   THREE, W, H, D2R, clamp, lerp, ramp, io, out3, win, v3, rng, COR,
@@ -59,7 +59,7 @@ function aparelhos(t, k) {
   const [n, un] = contador(t, k);
   apNum.textContent = String(n);
   apUn.textContent = n === 1 && un === 'NOITES' ? 'NOITE' : (n !== 1 && un === 'NOITE' ? 'NOITES' : un);
-  // maré em São Luís: 4,6 m de hoje → "menos da metade" (estimativa) do "Sem ela" até a Lua voltar
+  // maré em Sêo Luís: 4,6 m de hoje → "menos da metade" (estimativa) do "Sem ela" até a Lua voltar
   const sem = k >= 2 && k <= 5 ? (k === 2 ? io(ramp(t, T_SOBRA + 0.3, T_SOBRA + 1.5)) : 1) : (k === 6 ? 1 - io(ramp(t, T_VOLTA, T_VOLTA + 1.1)) : 0);
   mAgua.style.height = `${lerp(100, 0, sem)}%`;
   mHach.style.height = `${lerp(0, 46, sem)}%`; mHach.style.opacity = sem;
@@ -139,8 +139,8 @@ function poeLuaDaCapa() { // a Lua fica sempre no mesmo lugar do céu da praia: 
 }
 poeLuaDaCapa();
 
-// ======================================================================= SÃO LUÍS (cena 2)
-// Cais na baía de São Marcos: régua de maré, barcos de pesca na lama, casario colonial e a igreja da Sé ao fundo.
+// ======================================================================= SêO LUÍS (cena 2)
+// Cais na baía de Sêo Marcos: régua de maré, barcos de pesca na lama, casario colonial e a igreja da Sé ao fundo.
 const sl = new THREE.Group(); scene.add(sl);
 const lamaZ = (z) => clamp(5.6 + (z - 4) * 0.19, -2.5, 5.6);
 const lamaGeo = new THREE.PlaneGeometry(260, 90, 80, 45);
@@ -173,7 +173,7 @@ const faixaSem = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 2.2), new THREE.Mes
 faixaSem.position.set(5.0, 1.1, -28.45); sl.add(faixaSem);
 const rAlta = rotulo('MARÉ ALTA', { tam: 44, largura: 3.0 }), rBaixa = rotulo('MARÉ BAIXA', { tam: 44, largura: 3.0 });
 const rSem = rotulo('SEM LUA: < METADE · ESTIMATIVA', { tam: 44, largura: 7.6, cor: '#C4E2FF' });
-const rSL = rotulo('SÃO LUÍS · MARANHÃO', { tam: 46, largura: 9 });
+const rSL = rotulo('SêO LUÍS · MARANHêO', { tam: 46, largura: 9 });
 sl.add(rAlta, rBaixa, rSem, rSL);
 const barcos = [
   { b: barco({ L: 7, cor: 0x2f6fa8, faixa: 0xe9e4d8, vela: 0xb5452f }), x: -5, z: -20, ry: 0.5, rola: 0.2 },
@@ -204,7 +204,7 @@ for (let i = 0; i < 46; i++) {
   c.position.set(x, tipo === 1 ? 0.1 : 0, z); c.rotation.y = r() * 6.28; recife.add(c);
   if (tipo !== 3) origens.push([x, tipo === 2 ? 1.0 * esc : tipo === 1 ? 0.7 * esc : 1.6 * esc, z]);
 }
-// desova: pacotes de ovos sobem dos corais (o assunto da cena, não decoração)
+// desova: pacotes de ovos sobem dos corais (o assunto da cena, nêo decoraçêo)
 const NOV = 900, ovosPos = new Float32Array(NOV * 3), ovosDados = [];
 for (let i = 0; i < NOV; i++) { const o = origens[i % origens.length]; ovosDados.push({ o, t0: r() * 3.2, v: 0.55 + r() * 0.7, dx: (r() - 0.5) * 0.6, dz: (r() - 0.5) * 0.6, ph: r() * 6.28 }); }
 const ovosGeo = new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(ovosPos, 3));
@@ -239,7 +239,7 @@ const rLuaSeta = rotulo('PARA A LUA', { tam: 46, largura: 2.6, cor: '#FACC15' })
 const rExag = rotulo('MARÉ EXAGERADA PARA SE VER', { tam: 40, largura: 4.6 }); scene.add(rExag);
 const rSoSol = rotulo('SOBRA SÓ A MARÉ DO SOL', { tam: 44, largura: 4.4, cor: '#C4E2FF' }); scene.add(rSoSol);
 const pinoSL = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 8), anel(0xffffff, 1)); pinoSL.position.copy(noGlobo(-2.53, -44.3, R * 1.01)); terra.add(pinoSL);
-const rPinoSL = rotulo('SÃO LUÍS', { tam: 40, largura: 1.6 }); rPinoSL.position.copy(noGlobo(-2.53, -44.3, R * 1.01)).add(v3(0.95, 0.25, 0.3)); terra.add(rPinoSL);
+const rPinoSL = rotulo('SêO LUÍS', { tam: 40, largura: 1.6 }); rPinoSL.position.copy(noGlobo(-2.53, -44.3, R * 1.01)).add(v3(0.95, 0.25, 0.3)); terra.add(rPinoSL);
 // eixo (cena 5)
 const eixoG = new THREE.Group(); scene.add(eixoG);
 const eixo = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, R * 2.9, 12), anel(0xffffff, 1)); eixoG.add(eixo);
@@ -318,7 +318,7 @@ function renderAt(t) {
     if (k === 1) {
       // a noite sem Lua: câmera mais aberta, um contorno tracejado onde a Lua estava
       renderer.toneMappingExposure = lerp(1.0, 0.85, io(ramp(t, F.escura.ini, F.escura.ini + 1.5)));
-      cam(v3(lerp(2.3, 1.9, io(f)), lerp(1.75, 1.6, f), lerp(13.5, 12.0, io(f))), CAPA_ALVO, 40); // mesma direção da capa: o contorno fica onde a Lua estava
+      cam(v3(lerp(2.3, 1.9, io(f)), lerp(1.75, 1.6, f), lerp(13.5, 12.0, io(f))), CAPA_ALVO, 40); // mesma direçêo da capa: o contorno fica onde a Lua estava
       fantasma.position.copy(LUA_POS); fantasma.scale.setScalar(LUA_R); fantasma.lookAt(camera.position);
       fantasma.material.opacity = 0.9 * win(t, CORTES[1] + 0.2, CORTES[2], 0.5, 0.2);
           } else {
@@ -328,7 +328,7 @@ function renderAt(t) {
       crianca.userData.bracoD.rotation.x = 2.3;
     }
   } else if (k === 2) {
-    // ------------------------------------------------ SÃO LUÍS, fim de tarde
+    // ------------------------------------------------ SêO LUÍS, fim de tarde
     so(sl); ceuDome.set(m, 0x6aa6da, 0xf2d7b4); sombraCaixa(70); hemi.intensity = lerp(1.0, 0.9, m); hemi.groundColor.set(0x6b5a40);
     luz.color.set(0xffe2b8); luz.intensity = lerp(2.6, 2.0, m);
     luz.position.set(-70, 45, 40); luz.target.position.set(0, 0, -15);
@@ -359,7 +359,7 @@ function renderAt(t) {
     luz.color.set(0xe2f2ff); luz.intensity = lerp(1.8, 0.8, m); sombraCaixa(30);
     luz.position.set(4, 40, -10); luz.target.position.set(0, 0, -4);
     cam(v3(lerp(1.5, 0.6, io(f)), lerp(2.6, 3.0, f), lerp(11.0, 9.0, io(f))), v3(0, lerp(4.4, 4.9, f), -6), 46);
-    // desova: começa com a fala; no "perderiam esse sinal" não sai mais nada e o que subiu se apaga
+    // desova: começa com a fala; no "perderiam esse sinal" nêo sai mais nada e o que subiu se apaga
     const t0 = F.corais.ini - 0.4, corte = T_SINAL + 0.2;
     for (let i = 0; i < NOV; i++) {
       const d = ovosDados[i], ts = t0 + d.t0, idade = t - ts;
@@ -384,7 +384,7 @@ function renderAt(t) {
     if (k === 4) {
       so(planeta, bojo, setaLua, estrelas); cam(v3(0, 3.0, lerp(31, 28.5, io(f))), v3(0, 3.0, 0), 36);
       planeta.rotation.set(-10 * D2R, 0, 0); terra.rotation.set(0, (48 + 10 * f) * D2R, 0);
-      // a direção da Lua: diagonal para cima à direita (no plano da tela)
+      // a direçêo da Lua: diagonal para cima à direita (no plano da tela)
       const a = 35 * D2R; bojo.rotation.set(0, 0, a - Math.PI / 2);
       const alon = lerp(1.24, 1.08, m), lat = 1 / Math.sqrt(alon);
       casca.scale.set(lat * 1.012, alon * 1.012, lat * 1.012);
@@ -400,7 +400,7 @@ function renderAt(t) {
     } else {
       so(planeta, eixoG, prumo, orbita, leque, estrelas); cam(v3(0, 2.4, lerp(34, 31, io(f))), v3(0, 2.4, 0), 36);
       pinoSL.visible = false;
-      // hoje: 23,3° ± 1,3° (oscilação lenta pequena). Sem Lua: balança mais — ilustrativo, o quanto é debatido.
+      // hoje: 23,3° ± 1,3° (oscilaçêo lenta pequena). Sem Lua: balança mais — ilustrativo, o quanto é debatido.
       const amp = lerp(1.3, 9, m), obl = 23.3 + amp * Math.sin((t - CORTES[5]) * lerp(1.1, 2.2, m));
       planeta.rotation.set(0, 0, -obl * D2R); terra.rotation.set(0, (44 + (t - CORTES[5]) * 2.5) * D2R, 0);
       eixoG.rotation.set(0, 0, -obl * D2R);

@@ -36,7 +36,7 @@ Una pregunta «¿Y si…?» se convierte en un reel vertical de ~60 s: un mundo 
 |---|---|---|
 | **¿Y si la Tierra no tuviera inclinación?** (`exemplos/terra-sem-inclinacao`) | inclinación de 23,4° → 0° + día del año | Porto Alegre, Manaus y la Estación Antártica Comandante Ferraz; globo con los continentes reales; el Sol recorriendo el horizonte del polo |
 | **¿Y si el Sol desapareciera ahora?** (`exemplos/sol-sumisse`) | cronómetro «tiempo sin Sol» + temperatura | los 8 min 20 s que tarda la luz, la Tierra saliendo de su órbita en línea recta, la vida en las fuentes hidrotermales |
-| **¿Y si la Luna desapareciera?** (`exemplos/lua-sumisse`) | «tiempo sin Luna» + altura de la marea | mareas de São Luís, corales que desovan según la Luna, el eje de la Tierra |
+| **¿Y si la Luna desapareciera?** (`exemplos/lua-sumisse`) | «tiempo sin Luna» + altura de la marea | mareas de Sêo Luís, corales que desovan según la Luna, el eje de la Tierra |
 
 ## El proceso, de principio a fin
 

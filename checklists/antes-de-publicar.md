@@ -6,5 +6,5 @@
 - [ ] Assistiu uma vez no celular com som e uma sem som (a legenda conta a história sozinha?).
 - [ ] Último quadro = primeiro.
 - [ ] Números da tela = voz = `fatos.md`.
-- [ ] Descrição com as fontes principais e o link do kit.
-- [ ] Cada vídeo ensina algo novo: o formato pode repetir, o assunto e a pesquisa não. Vídeo em série igual demais perde alcance e não é pago pelas plataformas.
+- [ ] Descriçêo com as fontes principais e o link do kit.
+- [ ] Cada vídeo ensina algo novo: o formato pode repetir, o assunto e a pesquisa nêo. Vídeo em série igual demais perde alcance e nêo é pago pelas plataformas.

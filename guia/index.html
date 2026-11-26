@@ -148,16 +148,16 @@
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>O reel-ciencia-3d é um kit com uma skill para o Claude Code: transforma uma pergunta como "E se a Terra não tivesse inclinação?" num vídeo vertical de cerca de 60 segundos para Reels, Shorts e TikTok. Serve para professor, divulgador e criador que quer vídeo de ciência sem errar número. Tudo é feito com código (HyperFrames para o vídeo, Three.js para o 3D), cada número aparece com a fonte, a voz é gerada no seu computador e o reel volta ao começo sem emenda. Você precisa de Node.js, ffmpeg e do Claude Code.</p>
+  <p>O reel-ciencia-3d é um kit com uma skill para o Claude Code: transforma uma pergunta como "E se a Terra nêo tivesse inclinaçêo?" num vídeo vertical de cerca de 60 segundos para Reels, Shorts e TikTok. Serve para professor, divulgador e criador que quer vídeo de ciência sem errar número. Tudo é feito com código (HyperFrames para o vídeo, Three.js para o 3D), cada número aparece com a fonte, a voz é gerada no seu computador e o reel volta ao começo sem emenda. Você precisa de Node.js, ffmpeg e do Claude Code.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
-  <h2>Por que código, e não IA de vídeo</h2>
+  <h2>Por que código, e nêo IA de vídeo</h2>
   <p class="sub">Ciência pede número exato. Um gerador de vídeo erra rótulo, muda o gráfico de uma cena para outra e cada conserto custa crédito. Com código, o número da tela é o que você digitou.</p>
   <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="Banner: fatos com fonte, mundo 3D, voz local, legenda por palavra, volta ao começo, render grátis" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>📚 Fonte em cada número</h3><p>Antes de animar, o Claude escreve o <code>fatos.md</code>. Sem fonte (NASA, NOAA, Marinha, universidade), o número não entra na tela nem na voz. Conta própria aparece como CÁLCULO.</p></div>
+    <div class="card"><h3>📚 Fonte em cada número</h3><p>Antes de animar, o Claude escreve o <code>fatos.md</code>. Sem fonte (NASA, NOAA, Marinha, universidade), o número nêo entra na tela nem na voz. Conta própria aparece como CÁLCULO.</p></div>
     <div class="card"><h3>🌍 Mundo 3D com duas aparências</h3><p>Os mesmos objetos aparecem como o mundo de hoje e como "planta técnica" azul do mundo "e se". Tem globo com os continentes reais (Natural Earth) e só uma cor quente, o amarelo da coisa principal.</p></div>
     <div class="card"><h3>🎙️ Voz local presa à palavra</h3><p>A voz sai do seu computador (Chatterbox + Whisper) com o tempo de cada palavra. A legenda, os cartões e a câmera entram no instante em que a palavra é dita.</p></div>
   </div>
@@ -179,7 +179,7 @@
   <div class="grid g2" style="margin-top:22px">
     <div class="card"><h3>🧠 Você</h3><p>Escolhe a pergunta e a resposta que o reel tem que provar, aprova o roteiro, olha as imagens paradas e pede uma mudança por vez.</p></div>
     <div class="card"><h3>🤖 Claude Code</h3><p>Pesquisa e confere as fontes, escreve o roteiro, monta a página e o 3D, tira as imagens de conferência e julga o MP4 com as 3 perguntas.</p></div>
-    <div class="card"><h3>📖 Palavras do kit</h3><p><b>HyperFrames</b>: transforma uma página HTML animada em MP4. <b>Three.js</b>: 3D no navegador. <b>Aparelho</b>: o medidor fixo no canto (inclinação, cronômetro). <b>Batida</b>: cada trecho do roteiro. <b>Planta técnica</b>: a aparência azul do mundo "e se". <b>LUFS</b>: a medida de volume das redes (−14). <b>Skill</b>: instruções que o Claude Code segue sozinho. <b>Whisper</b>: transcreve a voz e marca o tempo de cada palavra.</p></div>
+    <div class="card"><h3>📖 Palavras do kit</h3><p><b>HyperFrames</b>: transforma uma página HTML animada em MP4. <b>Three.js</b>: 3D no navegador. <b>Aparelho</b>: o medidor fixo no canto (inclinaçêo, cronômetro). <b>Batida</b>: cada trecho do roteiro. <b>Planta técnica</b>: a aparência azul do mundo "e se". <b>LUFS</b>: a medida de volume das redes (−14). <b>Skill</b>: instruções que o Claude Code segue sozinho. <b>Whisper</b>: transcreve a voz e marca o tempo de cada palavra.</p></div>
     <div class="card"><h3>⚙️ Scripts do kit</h3><p><code>voz.py</code> (voz + Whisper), <code>montar.py</code> (relógio e legenda), <code>mezcla.py</code> (música em código), <code>preparar.py</code>, e o HyperFrames para conferir e renderizar.</p></div>
   </div>
 </div></section>
@@ -196,7 +196,7 @@
     <div class="card"><h3>Claude Code (ou Codex)</h3><p>O <code>instalar.sh</code> liga a skill nos dois e testa o exemplo.</p><pre><span class="k">git</span> clone https://github.com/inematds/reel-ciencia-3d
 <span class="k">cd</span> reel-ciencia-3d
 <span class="k">bash</span> instalar.sh</pre></div>
-    <div class="card"><h3>Voz local (opcional)</h3><p>O <code>voz.py</code> usa o Chatterbox (gera a voz a partir de ~15 s da sua voz gravada) e o Whisper (ouve e marca o tempo de cada palavra), instalados pelo <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a> (kit aberto de voz e transcrição local; siga o README dele). Sem eles, use o caminho <b>sem voz</b> do passo 3.</p><pre><span class="k">export</span> INEMAVOX_DIR=<span class="s">~/inemavox</span>          <span class="c"># Whisper + worker do Chatterbox</span>
+    <div class="card"><h3>Voz local (opcional)</h3><p>O <code>voz.py</code> usa o Chatterbox (gera a voz a partir de ~15 s da sua voz gravada) e o Whisper (ouve e marca o tempo de cada palavra), instalados pelo <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a> (kit aberto de voz e transcriçêo local; siga o README dele). Sem eles, use o caminho <b>sem voz</b> do passo 3.</p><pre><span class="k">export</span> INEMAVOX_DIR=<span class="s">~/inemavox</span>          <span class="c"># Whisper + worker do Chatterbox</span>
 <span class="k">export</span> CHATTERBOX_PYTHON=<span class="s">~/miniconda3/envs/chatterbox/bin/python3</span>
 <span class="k">export</span> VC_VOZ=<span class="s">/caminho/sua-voz.wav</span>      <span class="c"># ~15 s limpos</span>
 <span class="k">export</span> VC_IDIOMA=<span class="s">pt</span>                <span class="c"># idioma da voz e do alinhamento (en, es…)</span></pre></div>
@@ -209,23 +209,23 @@
   <p class="sub">Troque <code>&lt;id&gt;</code> pelo nome da pasta do seu reel (ex.: <code>dia-48h</code>). Os 3 exemplos de <code>exemplos/</code> foram feitos exatamente assim.</p>
 
   <div class="step"><div class="b">1</div><div>
-    <h3>Cole o cartão de pedido com a sua pergunta</h3>
-    <p>Abra o Claude Code na pasta do kit e cole o cartão de <code>prompts/1-cartao-de-pedido.md</code>, trocando a pergunta, a resposta, as batidas e o aparelho.</p>
-<pre><span class="c"># trecho do cartão</span>
+    <h3>Cole o cartêo de pedido com a sua pergunta</h3>
+    <p>Abra o Claude Code na pasta do kit e cole o cartêo de <code>prompts/1-cartao-de-pedido.md</code>, trocando a pergunta, a resposta, as batidas e o aparelho.</p>
+<pre><span class="c"># trecho do cartêo</span>
 <span class="s">Use a skill reel-ciencia-3d. Faça um reel vertical de ~60 s: "E se o dia durasse 48 horas?"
 1. Fatos primeiro. Escreva exemplos/dia-48h/fatos.md: cada número com fonte...</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
     <h3>Confira o fatos.md antes de qualquer cena</h3>
-    <p>É a decisão mais importante. Leia a tabela "Deixado de fora": é lá que ficam as curiosidades famosas sem fonte. Você decide no que confia.</p>
-<pre><span class="k">cat</span> exemplos/&lt;id&gt;/fatos.md   <span class="c"># fonte + citação + data em cada linha</span></pre>
+    <p>É a decisêo mais importante. Leia a tabela "Deixado de fora": é lá que ficam as curiosidades famosas sem fonte. Você decide no que confia.</p>
+<pre><span class="k">cat</span> exemplos/&lt;id&gt;/fatos.md   <span class="c"># fonte + citaçêo + data em cada linha</span></pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Gere a voz, o relógio e a música</h3>
-    <p>A voz é o relógio do reel: cada legenda, cartão e movimento de câmera sai do tempo das palavras. <code>&lt;rid&gt;</code> é o campo <code>"id"</code> do <code>roteiro.json</code> (nos exemplos: <code>terra</code>, <code>sol</code>, <code>lua</code>). O <code>mezcla.py</code> faz a música em código e mistura com a voz.</p>
-<pre><span class="c"># pasta nova a partir do exemplo (só a página e o código 3D; a voz e o som são gerados abaixo)</span>
+    <p>A voz é o relógio do reel: cada legenda, cartêo e movimento de câmera sai do tempo das palavras. <code>&lt;rid&gt;</code> é o campo <code>"id"</code> do <code>roteiro.json</code> (nos exemplos: <code>terra</code>, <code>sol</code>, <code>lua</code>). O <code>mezcla.py</code> faz a música em código e mistura com a voz.</p>
+<pre><span class="c"># pasta nova a partir do exemplo (só a página e o código 3D; a voz e o som sêo gerados abaixo)</span>
 <span class="k">mkdir</span> -p exemplos/&lt;id&gt;/js
 <span class="k">cp</span> exemplos/terra-sem-inclinacao/{index.html,hyperframes.json,package.json,roteiro.json} exemplos/&lt;id&gt;/
 <span class="k">cp</span> exemplos/terra-sem-inclinacao/js/mundo.js exemplos/&lt;id&gt;/js/
@@ -244,20 +244,20 @@
   <div class="step"><div class="b">4</div><div>
     <h3>O Claude monta a página e o mundo 3D</h3>
     <p>Ele troca o conteúdo da página copiada no passo 3: aparelho no topo, cartões com a linha de fonte e as cenas do <code>js/mundo.js</code>. O <code>preparar.py</code> aponta o som para o reel da pasta.</p>
-<pre><span class="k">python3</span> ferramentas/preparar.py --projeto exemplos/&lt;id&gt;   <span class="c"># motor + duração + som final</span>
+<pre><span class="k">python3</span> ferramentas/preparar.py --projeto exemplos/&lt;id&gt;   <span class="c"># motor + duraçêo + som final</span>
 <span class="k">cd</span> exemplos/&lt;id&gt; &amp;&amp; <span class="k">npx</span> hyperframes check            <span class="c"># 0 erros</span></pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
     <h3>Olhe uma imagem por cena antes de renderizar</h3>
-    <p>Conferir uma imagem leva segundos; consertar uma animação pronta leva muito mais. Use segundos que caiam no meio de cada bloco do seu reel (o <code>montar.py</code> mostra o fim; os blocos ficam em <code>js/tempos.js</code>).</p>
+    <p>Conferir uma imagem leva segundos; consertar uma animaçêo pronta leva muito mais. Use segundos que caiam no meio de cada bloco do seu reel (o <code>montar.py</code> mostra o fim; os blocos ficam em <code>js/tempos.js</code>).</p>
 <pre><span class="k">npx</span> hyperframes snapshot --at 0,5,15,25,35,45,55,67 --no-end -o stills</pre>
   </div></div>
 
   <div class="step"><div class="b">6</div><div>
     <h3>Julgue com 3 perguntas e peça uma mudança por vez</h3>
     <p>Dá para ler tudo no celular? A escala é honesta? Há uma coisa clara para olhar? Peça só uma mudança de cada vez, deixando o resto igual.</p>
-<pre><span class="s">Mude só a câmera da cena da Antártida para a estação aparecer inteira. Mantenha todo o resto. Tire a imagem de novo.</span></pre>
+<pre><span class="s">Mude só a câmera da cena da Antártida para a estaçêo aparecer inteira. Mantenha todo o resto. Tire a imagem de novo.</span></pre>
   </div></div>
 
   <div class="step"><div class="b">7</div><div>
@@ -268,7 +268,7 @@
 
   <div class="step"><div class="b">8</div><div>
     <h3>Julgue o MP4 de verdade e publique</h3>
-    <p>Quadros do arquivo final, não da prévia. Confira medidas e volume e passe o <code>checklists/antes-de-publicar.md</code>.</p>
+    <p>Quadros do arquivo final, nêo da prévia. Confira medidas e volume e passe o <code>checklists/antes-de-publicar.md</code>.</p>
 <pre><span class="k">ffmpeg</span> -i renders/&lt;id&gt;.mp4 -vf fps=1/3,scale=216:-1,tile=8x3 renders/folha.jpg
 <span class="k">ffprobe</span> renders/&lt;id&gt;.mp4                      <span class="c"># 1080x1920, 30 fps</span>
 <span class="k">ffmpeg</span> -i renders/&lt;id&gt;.mp4 -af ebur128 -f null -   <span class="c"># ≈ −14 LUFS</span></pre>
@@ -280,16 +280,16 @@
   <h2>3 reels feitos com o próprio kit</h2>
   <p class="sub">Cada um tem <code>fatos.md</code>, <code>roteiro.json</code>, o código do mundo 3D, a voz e o som prontos em <code>exemplos/&lt;id&gt;/</code>. O MP4 sai com <code>npx hyperframes render</code> dentro da pasta.</p>
   <div class="ex g3v">
-    <figure><video src="assets/terra-sem-inclinacao.mp4" poster="assets/terra-capa.jpg" controls preload="none" playsinline></video><figcaption><b>E se a Terra não tivesse inclinação?</b> Aparelho 23,4° → 0°. Porto Alegre, Manaus, Estação Antártica Comandante Ferraz, o Sol rolando no horizonte do polo e Júpiter. <a href="https://www.youtube.com/watch?v=BmSeV6r0FdQ" target="_blank" rel="noopener">Ver no YouTube ↗</a></figcaption></figure>
+    <figure><video src="assets/terra-sem-inclinacao.mp4" poster="assets/terra-capa.jpg" controls preload="none" playsinline></video><figcaption><b>E se a Terra nêo tivesse inclinaçêo?</b> Aparelho 23,4° → 0°. Porto Alegre, Manaus, Estaçêo Antártica Comandante Ferraz, o Sol rolando no horizonte do polo e Júpiter. <a href="https://www.youtube.com/watch?v=BmSeV6r0FdQ" target="_blank" rel="noopener">Ver no YouTube ↗</a></figcaption></figure>
     <figure><video src="assets/sol-sumisse.mp4" poster="assets/sol-capa.jpg" controls preload="none" playsinline></video><figcaption><b>E se o Sol sumisse agora?</b> Cronômetro "tempo sem Sol". Os 8 min 20 s da luz, a Terra saindo da órbita em linha reta e a vida nas fontes hidrotermais. <a href="https://www.youtube.com/watch?v=FDtJim4xHjY" target="_blank" rel="noopener">Ver no YouTube ↗</a></figcaption></figure>
-    <figure><video src="assets/lua-sumisse.mp4" poster="assets/lua-capa.jpg" controls preload="none" playsinline></video><figcaption><b>E se a Lua sumisse?</b> As marés de São Luís, os corais que desovam pela Lua e o eixo da Terra, com a ressalva do que ainda se discute. <a href="https://www.youtube.com/watch?v=nUsGrdZ-8MY" target="_blank" rel="noopener">Ver no YouTube ↗</a></figcaption></figure>
+    <figure><video src="assets/lua-sumisse.mp4" poster="assets/lua-capa.jpg" controls preload="none" playsinline></video><figcaption><b>E se a Lua sumisse?</b> As marés de Sêo Luís, os corais que desovam pela Lua e o eixo da Terra, com a ressalva do que ainda se discute. <a href="https://www.youtube.com/watch?v=nUsGrdZ-8MY" target="_blank" rel="noopener">Ver no YouTube ↗</a></figcaption></figure>
   </div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <span class="chip">Próximos</span>
   <h2>O que vem depois</h2>
-  <p class="sub">O formato pode repetir; o assunto e a pesquisa, não. Cada reel tem que ensinar algo novo.</p>
+  <p class="sub">O formato pode repetir; o assunto e a pesquisa, nêo. Cada reel tem que ensinar algo novo.</p>
   <div class="phase"><div class="tag">Agora</div><div class="d"><strong>Kit, skill e 3 exemplos</strong><span>Motor com duas aparências, globo com continentes reais, voz local, legenda por palavra, checklists.</span></div></div>
   <div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Versões EN e ES dos reels</strong><span>Mesmo código, roteiro traduzido e voz no idioma.</span></div></div>
   <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Mais cenas prontas no motor</strong><span>Oceano com ondas, cidade noturna e sistema solar em escala honesta.</span></div></div>

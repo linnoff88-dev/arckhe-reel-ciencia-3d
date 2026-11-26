@@ -12,7 +12,7 @@ roteiro.json (as chaves em espanhol do formato antigo também valem: bloques, hu
    "blocos": [{"id": "abertura", "frases": [{"id": "hook", "texto": "..."}]}]}
 
 Como funciona:
-  1. Cada frase vira uma fala no Chatterbox (inemavox, GPU) com a voz clonada (padrão: nei).
+  1. Cada frase vira uma fala no Chatterbox (inemavox, GPU) com a voz clonada (padrêo: nei).
   2. O Whisper large-v3 local ouve cada frase, mede a semelhança com o texto e dá o tempo de cada palavra.
      Frase abaixo de VC_SIM_MIN (0,80) é gerada de novo (até 2 vezes).
   3. Junta tudo com `pausa` entre frases e `intervalo_blocos` entre blocos.
@@ -44,7 +44,7 @@ SR = 48000
 DICIONARIO = [
     (r"\bINEMA\.CLUB\b", "Inema Club"), (r"\bLLM\b", "éle éle ême"), (r"\bIA\b", "i a"), (r"\bAPI\b", "a pê i"), (r"\bMP4\b", "ême pê quatro"),
     (r"\bHTML\b", "agá tê ême éle"), (r"\bSVG\b", "ésse vê gê"), (r"\bCRM\b", "cê érre ême"),
-    (r"\bClaude Code\b", "Clód Côud"), (r"\bClaude\b", "Clód"), (r"\bGitHub\b", "guit rãb"),
+    (r"\bClaude Code\b", "Clód Côud"), (r"\bClaude\b", "Clód"), (r"\bGitHub\b", "guit rêb"),
     (r"/([a-z][\w-]*)", lambda m: "barra " + m.group(1).replace("-", " ")),
 ]
 
@@ -122,7 +122,7 @@ def main():
     ref = caminho_voz(voz)
     for need in (CB_PY, VOX_PY, ref):
         if not os.path.exists(need):
-            sys.exit(f"Falta: {need}" + (" — defina VC_VOZ=/caminho/sua-voz.wav" if str(need) == str(ref) else " (ver README › Instalação)"))
+            sys.exit(f"Falta: {need}" + (" — defina VC_VOZ=/caminho/sua-voz.wav" if str(need) == str(ref) else " (ver README › Instalaçêo)"))
 
     saida = projeto / "voz" / rot["id"]
     cache = saida / "cache"
@@ -189,7 +189,7 @@ def main():
             if j:
                 lista.append(silencio(pausa)); t += pausa
             d = json.loads(arq(f).read_text())
-            # corta a frase entre a 1ª e a última palavra ouvida: o Chatterbox às vezes deixa respiração ou
+            # corta a frase entre a 1ª e a última palavra ouvida: o Chatterbox às vezes deixa respiraçêo ou
             # ruído de 1–3 s no fim, que viraria buraco entre as frases
             a0 = max(0.0, d["words"][0][1] - 0.06)
             a1 = min(d["dur"], d["words"][-1][2] + 0.18)

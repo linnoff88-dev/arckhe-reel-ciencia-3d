@@ -1,4 +1,4 @@
-// "E se a Terra não tivesse inclinação?" — o mundo 3D do reel, desenhado só a partir do tempo do vídeo.
+// "E se a Terra nêo tivesse inclinaçêo?" — o mundo 3D do reel, desenhado só a partir do tempo do vídeo.
 // Fatos usados: fatos.md (F1–F12). Cenas: campo → sombra → Porto Alegre → globo (Manaus) → Antártida (Ferraz)
 // → planeta (+7% em janeiro) → polo → Júpiter → volta (o último quadro repete o primeiro).
 import {
@@ -42,7 +42,7 @@ function data(d) {
   return `${String(n + 1).padStart(2, '0')} ${MESES[m]}`;
 }
 const declinacao = (d, tiltDeg) => tiltDeg * Math.sin((2 * Math.PI * (d - 80)) / 365);
-// direção do Sol para latitude φ, ângulo horário h (0 = meio-dia), declinação δ. Leste = +x, cima = +y, norte = -z.
+// direçêo do Sol para latitude φ, ângulo horário h (0 = meio-dia), declinaçêo δ. Leste = +x, cima = +y, norte = -z.
 function sol(phi, h, dec) {
   const p = phi * D2R, d = dec * D2R;
   const e = -Math.cos(d) * Math.sin(h), n = Math.sin(d) * Math.cos(p) - Math.cos(d) * Math.cos(h) * Math.sin(p);
@@ -90,7 +90,7 @@ for (let i = 0; i < 26; i++) {
 }
 const caminho = solido(new THREE.PlaneGeometry(2.2, 140), mat(0xd9c9a3, 0x1d2836), false, false);
 caminho.rotation.x = -Math.PI / 2; caminho.position.set(3.2, 0.02, -40); campo.add(caminho);
-// marcas da sombra de HOJE (com inclinação): meio-dia de junho e de dezembro em 30°S
+// marcas da sombra de HOJE (com inclinaçêo): meio-dia de junho e de dezembro em 30°S
 const marcas = new THREE.Group(); campo.add(marcas);
 function marca(len, txt) {
   const linha = new THREE.Mesh(new THREE.PlaneGeometry(0.08, len), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0 }));
@@ -99,10 +99,10 @@ function marca(len, txt) {
   const l = rotulo(txt, { tam: 44, largura: 1.5 }); l.position.set(2.0, 0.3, len); marcas.add(l);
   return { mat: linha.material, l };
 }
-const altura = 2.3; // altura da pessoa (sombra = altura / tan(elevação))
+const altura = 2.3; // altura da pessoa (sombra = altura / tan(elevaçêo))
 const somb = (el) => altura / Math.tan(el * D2R);
 const mJun = marca(somb(90 - 30 - 23.4), 'JUN · HOJE'), mDez = marca(somb(90 - 30 + 23.4), 'DEZ · HOJE');
-const rotSemIncl = rotulo('SEM INCLINAÇÃO · O ANO TODO', { tam: 40, largura: 2.9, cor: '#FACC15' });
+const rotSemIncl = rotulo('SEM INCLINAÇêO · O ANO TODO', { tam: 40, largura: 2.9, cor: '#FACC15' });
 campo.add(rotSemIncl);
 
 // PORTO ALEGRE (cena 2) — orla do Guaíba ao fim da tarde, chaminé da Usina do Gasômetro
@@ -147,7 +147,7 @@ const estrelas = new THREE.Points(new THREE.BufferGeometry().setAttribute('posit
   new THREE.PointsMaterial({ color: 0xffffff, size: 2.2, sizeAttenuation: false, transparent: true, opacity: 0.75 }));
 scene.add(estrelas);
 
-// ANTÁRTIDA (cena 4) — Estação Comandante Ferraz, baía do Almirantado
+// ANTÁRTIDA (cena 4) — Estaçêo Comandante Ferraz, baía do Almirantado
 const anta = new THREE.Group(); scene.add(anta);
 const gelo = solido(new THREE.PlaneGeometry(500, 500, 40, 40), mat(0xeef3f7, 0x2b4462), false, false);
 gelo.rotation.x = -Math.PI / 2; { const p = gelo.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); if (y > 30) p.setZ(i, (y - 30) * 0.25 * (0.6 + r() * 0.8)); } gelo.geometry.computeVertexNormals(); }
@@ -160,9 +160,9 @@ for (let i = 0; i < 6; i++) {
   mod.position.set(-14 + i * 6.3, 2.6, 8 + (i % 2) * 0.6); anta.add(mod);
   const pe = solido(new THREE.BoxGeometry(5.6, 1, 0.4), mat(0x555a60, COR.eseFill)); pe.position.set(-14 + i * 6.3, 0.5, 8); anta.add(pe);
 }
-const rotFerraz = rotulo('ESTAÇÃO FERRAZ · 62°S', { tam: 44, largura: 15 }); rotFerraz.position.set(-6, 36, 8); anta.add(rotFerraz);
+const rotFerraz = rotulo('ESTAÇêO FERRAZ · 62°S', { tam: 44, largura: 15 }); rotFerraz.position.set(-6, 36, 8); anta.add(rotFerraz);
 
-// CÚPULA DO CÉU (cenas 2 e 4) — o caminho do Sol em junho e em dezembro, que vira um só sem inclinação
+// CÚPULA DO CÉU (cenas 2 e 4) — o caminho do Sol em junho e em dezembro, que vira um só sem inclinaçêo
 function cupula(lat, raio, rotJ, rotD, rotIgual) {
   const g = new THREE.Group();
   const linha = (op) => new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: op, depthWrite: false });
@@ -203,9 +203,9 @@ function cupula(lat, raio, rotJ, rotD, rotIgual) {
   g.userData.fade = (op) => { horiz.material.opacity = 0.7 * op; casca.material.opacity = 0.07 * op; };
   return g;
 }
-const cupPoa = cupula(-30, 70, 'JUN · ≈ 10 h', 'DEZ · ≈ 14 h', 'SEM INCLINAÇÃO · ≈ 12 h'); cupPoa.position.set(0, 0, 20); cidade.add(cupPoa);
-const cupFerraz = cupula(-62, 26, 'JUN · ≈ 5 h', 'DEZ · ≈ 20 h', 'SEM INCLINAÇÃO · ≈ 12 h'); cupFerraz.position.set(4, 0, 8); anta.add(cupFerraz);
-// marca o ritmo da cena da cúpula: hoje (junho → dezembro) e depois sem inclinação
+const cupPoa = cupula(-30, 70, 'JUN · ≈ 10 h', 'DEZ · ≈ 14 h', 'SEM INCLINAÇêO · ≈ 12 h'); cupPoa.position.set(0, 0, 20); cidade.add(cupPoa);
+const cupFerraz = cupula(-62, 26, 'JUN · ≈ 5 h', 'DEZ · ≈ 20 h', 'SEM INCLINAÇêO · ≈ 12 h'); cupFerraz.position.set(4, 0, 8); anta.add(cupFerraz);
+// marca o ritmo da cena da cúpula: hoje (junho → dezembro) e depois sem inclinaçêo
 function animaCupula(c, t, fJun, fDez, fJunta) {
   const tJ = palavra(fJun[0], fJun[1]), tD = palavra(fDez[0], fDez[1]), tI = F[fJunta].ini;
   const junta = io(ramp(t, tI + 0.2, tI + 1.6));
@@ -226,7 +226,7 @@ for (let i = 0; i < 40; i++) { const b = solido(new THREE.DodecahedronGeometry(0
 const trilhaSol = new THREE.Mesh(new THREE.TorusGeometry(180, 0.35, 6, 200), anelMat(COR.amarelo, 0.7)); trilhaSol.rotation.x = Math.PI / 2; trilhaSol.position.y = 2; polo.add(trilhaSol);
 const rotPolo = rotulo('O SOL RODA NO HORIZONTE', { tam: 44, largura: 6.4, cor: '#FACC15' }); polo.add(rotPolo);
 
-// JÚPITER (cena 7) — sozinho, sem comparação de tamanho falsa
+// JÚPITER (cena 7) — sozinho, sem comparaçêo de tamanho falsa
 const jup = new THREE.Group(); scene.add(jup);
 const faixas = (() => {
   const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const g = c.getContext('2d');
@@ -268,7 +268,7 @@ function renderAt(t) {
   hemi.intensity = lerp(0.95, 0.85, m); luz.intensity = lerp(2.6, 2.1, m); luz.color.set(0xfff1d6);
   discoSol.visible = true;
 
-  // sol do campo: 30°S; ao meio-dia, com a declinação do dia
+  // sol do campo: 30°S; ao meio-dia, com a declinaçêo do dia
   const dirCampo = (h) => sol(-30, h, declinacao(d, i));
 
   if (k === 0 || k === 1 || k === 8) {
@@ -311,12 +311,12 @@ function renderAt(t) {
     giro.rotation.x = (k === 3 ? lerp(-12, -22, io(fase)) : -8) * D2R;
     // eixo da Terra: inclinado pela variável incl (zero aqui)
     giro.rotation.z = -i * D2R;
-    // trópicos e círculos polares: fecham no equador e nos polos (sem inclinação)
-    const fecha = k === 5 ? io(ramp(t, palavra('planeta', 'verão') - 0.3, palavra('planeta', 'inverno') + 0.6)) : 0;
+    // trópicos e círculos polares: fecham no equador e nos polos (sem inclinaçêo)
+    const fecha = k === 5 ? io(ramp(t, palavra('planeta', 'verêo') - 0.3, palavra('planeta', 'inverno') + 0.6)) : 0;
     const lt = 23.4 * (1 - fecha), lp = 66.6 + 23.4 * fecha;
     poeLat(equador, 0); poeLat(tropN, lt); poeLat(tropS, -lt); poeLat(polN, lp); poeLat(polS, -lp);
     for (const m2 of [tropN, tropS, polN, polS]) m2.visible = k === 5;
-    rotTrop.material.opacity = k === 5 ? win(t, palavra('planeta', 'verão'), F.janeiro.ini, 0.4, 0.3) : 0;
+    rotTrop.material.opacity = k === 5 ? win(t, palavra('planeta', 'verêo'), F.janeiro.ini, 0.4, 0.3) : 0;
     rotTrop.position.set(0, R * 1.02 * Math.sin(lt * D2R) + 0.45, R * 0.9);
     rotEq.material.opacity = k === 3 ? win(t, palavra('manaus', 'equador') - 0.2, CORTES[4]) : 0;
     for (const [id, pn] of Object.entries(pinos)) {

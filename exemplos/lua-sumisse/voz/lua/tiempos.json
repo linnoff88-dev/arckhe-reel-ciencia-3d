@@ -70,7 +70,7 @@
   {
    "id": "sluis",
    "bloque": "b2",
-   "texto": "Em São Luís, no Maranhão, a maré média sobe e desce quatro vírgula seis metros.",
+   "texto": "Em Sêo Luís, no Maranhêo, a maré média sobe e desce quatro vírgula seis metros.",
    "inicio": 13.72,
    "fin": 19.16
   },
@@ -368,7 +368,7 @@
    "frase": "sluis"
   },
   {
-   "texto": "São",
+   "texto": "Sêo",
    "inicio": 13.86,
    "fin": 14.08,
    "frase": "sluis"
@@ -386,7 +386,7 @@
    "frase": "sluis"
   },
   {
-   "texto": "Maranhão,",
+   "texto": "Maranhêo,",
    "inicio": 14.84,
    "fin": 15.38,
    "frase": "sluis"
