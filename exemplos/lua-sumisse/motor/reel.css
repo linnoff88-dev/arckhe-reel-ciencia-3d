@@ -1,4 +1,4 @@
-/* Estilo INEMA dos reels "E se…?" — valores do STYLE.md. Fontes locais (sem download na hora do render). */
+/* Estilo ARCKHÉ dos reels "E se…?" — valores do STYLE.md. Fontes locais (sem download na hora do render). */
 @font-face { font-family: Sora; src: url(fontes/Sora.ttf); font-weight: 100 900; }
 @font-face { font-family: Inter; src: url(fontes/Inter-Regular.ttf); font-weight: 400; }
 @font-face { font-family: Inter; src: url(fontes/Inter-Bold.ttf); font-weight: 700; }
@@ -66,7 +66,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0c0c1
 .anel-leg i { display: inline-block; width: 22px; height: 22px; border-radius: 5px; background: #1d2633; border: 1.5px solid var(--borda); margin-right: 10px; vertical-align: -2px; }
 .anel-leg i.q { background: var(--amarelo); }
 
-/* legenda palavra a palavra (padrêo reel INEMA: Montserrat Black, contorno, palavra-chave amarela) */
+/* legenda palavra a palavra (padrêo reel ARCKHÉ: Montserrat Black, contorno, palavra-chave amarela) */
 #leg { position: absolute; left: 50%; top: 1250px; z-index: 8; width: 960px; text-align: center; opacity: 0;
   font: 900 76px/1.08 Montserrat, sans-serif; color: #fff; text-transform: uppercase; letter-spacing: .01em;
   -webkit-text-stroke: 9px #000; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.5); transform: translateX(-50%); }

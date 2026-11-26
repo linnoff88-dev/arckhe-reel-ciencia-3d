@@ -1,4 +1,4 @@
-# STYLE.md — reels de ciência "E se…?" (padrêo INEMA)
+# STYLE.md — reels de ciência "E se…?" (padrêo ARCKHÉ)
 
 Cole este arquivo na pasta do reel e diga ao Claude: `Use o STYLE.md para o visual.`
 Todos os valores vêm do código do motor (`motor/reel.css`, `motor/base.js`).
@@ -12,12 +12,12 @@ Todos os valores vêm do código do motor (`motor/reel.css`, `motor/base.js`).
 Um só mundo 3D, com duas aparências dos mesmos objetos, trocadas pelo aparelho:
 - **REAL** = o mundo de hoje (primeiros segundos e a volta): low-poly, sombra macia, luz do dia.
 - **E SE** = o mundo mudado: os mesmos objetos como planta técnica azul (preenchimento `#2B4462`/`#35557A`, arestas `#C4E2FF`, luz própria leve).
-- **Uma só cor quente**: o amarelo INEMA `#FACC15`, só na coisa principal da história (o Sol, o eixo, o número do aparelho, os números dos cartões, a palavra-chave da legenda).
+- **Uma só cor quente**: o amarelo ARCKHÉ `#FACC15`, só na coisa principal da história (o Sol, o eixo, o número do aparelho, os números dos cartões, a palavra-chave da legenda).
 
 ## Cores
 | Papel | Hex |
 |---|---|
-| Amarelo INEMA (único acento) | `#FACC15` (letra sobre ele: `#1A1206`) |
+| Amarelo ARCKHÉ (único acento) | `#FACC15` (letra sobre ele: `#1A1206`) |
 | Fundo / painéis | `#0C0C10`, painel `rgba(12,12,16,.74)`, borda `rgba(156,195,230,.30)` |
 | Texto | `#FFFFFF`; secundário `rgba(255,255,255,.78)` |
 | E SE — preenchimento | `#2B4462`, `#35557A` |

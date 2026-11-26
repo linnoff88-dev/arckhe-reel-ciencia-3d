@@ -14,5 +14,5 @@ python3 -c "import numpy" 2>/dev/null || { echo "Falta numpy (música em código
 echo "Testando o HyperFrames (baixa sozinho na 1ª vez)…"
 ( cd "$AQUI/exemplos/terra-sem-inclinacao" && npx --yes hyperframes check | tail -3 )
 echo
-echo "Voz local (opcional): inemavox com Chatterbox + Whisper. Sua voz: VC_VOZ=/caminho/sua-voz.wav"
+echo "Voz local (opcional): ARCKHÉvox com Chatterbox + Whisper. Sua voz: VC_VOZ=/caminho/sua-voz.wav"
 echo "Teste: no Claude Code, cole o cartêo de prompts/1-cartao-de-pedido.md com a sua pergunta."

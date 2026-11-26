@@ -1,6 +1,6 @@
 # reel-ciencia-3d — reels de ciencia «¿Y si…?» hechos solo con código
 
-[![Ciencia en código — reels ¿Y si…? en 3D](guia/assets/banner-es.jpg)](https://inematds.github.io/reel-ciencia-3d/guia/es/)
+[![Ciencia en código — reels ¿Y si…? en 3D](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reel-ciencia-3d es un kit con una skill para Claude Code: transforma una pregunt
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/reel-ciencia-3d/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## Cómo es
 
@@ -23,7 +23,7 @@ Una pregunta «¿Y si…?» se convierte en un reel vertical de ~60 s: un mundo 
 | Carpeta | Qué |
 |---|---|
 | `SKILL.md` | La skill para Claude Code / Codex: el proceso de 14 pasos y las piezas del motor |
-| `STYLE.md` | El estilo visual INEMA de los reels (colores, fuentes, ubicación de cada elemento, movimiento, sonido y elementos prohibidos) |
+| `STYLE.md` | El estilo visual ARCKHÉ de los reels (colores, fuentes, ubicación de cada elemento, movimiento, sonido y elementos prohibidos) |
 | `prompts/` | La tarjeta de pedido (copia y cambia la pregunta) y 8 decisiones breves |
 | `checklists/` | Datos · evaluar los cuadros (3 preguntas) · antes de publicar |
 | `motor/` | `base.js` (dos apariencias, cielo, globo con continentes reales, etiquetas, subtítulos, tarjetas), `reel.css`, fuentes, three.js, contornos de Natural Earth |
@@ -60,12 +60,12 @@ Una pregunta «¿Y si…?» se convierte en un reel vertical de ~60 s: un mundo 
 ## Instalar
 
 ```bash
-git clone https://github.com/inematds/reel-ciencia-3d && cd reel-ciencia-3d
+git clone https://github.com/linnoff88-dev/reel-ciencia-3d && cd reel-ciencia-3d
 bash instalar.sh            # conecta la skill con Claude Code/Codex y prueba HyperFrames
 ```
 
 Necesitas: Node.js 22+, ffmpeg, Python 3 con numpy (`python3 -m pip install numpy`), Claude Code (o Codex). HyperFrames se descarga automáticamente la primera vez (`npx hyperframes doctor` indica qué falta).
-Voz local (opcional): `voz.py` usa Chatterbox (genera el habla a partir de ~15 s de tu voz) y Whisper (marca el tiempo de cada palabra), de [inemavox](https://github.com/inematds/inemavox). Variables: `INEMAVOX_DIR` (carpeta de inemavox), `CHATTERBOX_PYTHON` (el Python del entorno de Chatterbox), `VC_VOZ=/ruta/tu-voz.wav`.
+Voz local (opcional): `voz.py` usa Chatterbox (genera el habla a partir de ~15 s de tu voz) y Whisper (marca el tiempo de cada palabra), de [ARCKHÉvox](https://github.com/linnoff88-dev/ARCKHÉvox). Variables: `ARCKHÉVOX_DIR` (carpeta de ARCKHÉvox), `CHATTERBOX_PYTHON` (el Python del entorno de Chatterbox), `VC_VOZ=/ruta/tu-voz.wav`.
 Sin voz local: `python3 ferramentas/montar.py --projeto exemplos/<id> --sem-voz` estima el tiempo de cada palabra según el texto, y `mezcla.py --duracao <fin>` crea solo la música; el reel sale con subtítulos y música.
 
 Para renderizar un ejemplo listo:
@@ -83,7 +83,7 @@ Renderizado: R$ 0 (en tu computadora). Voz y música: R$ 0 (locales). Claude: tu
 
 Código del kit: MIT. three.js: MIT (`motor/lib/LICENSE-three.js.txt`). Contornos de los continentes: Natural Earth (dominio público). Fuentes Sora, Inter, JetBrains Mono, Montserrat: SIL OFL (`motor/fontes/OFL.txt`). HyperFrames (Apache 2.0) y GSAP se descargan con las herramientas.
 
-Hecho por INEMA — contenido abierto y gratuito en [inema.club](https://inema.club).
+Hecho por ARCKHÉ — contenido abierto y gratuito en [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ## Aprendizaje propio
 

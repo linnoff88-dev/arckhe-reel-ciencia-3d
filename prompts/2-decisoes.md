@@ -21,7 +21,7 @@ O reel faz uma pergunta: "<E se …?>". A resposta que ele tem que provar: "<uma
 ```text
 Use o STYLE.md para o visual. Amarelo só em <a coisa principal>. Nada de texto abaixo de 28 px.
 ```
-Sem palavra vaga de gosto ("deixa cinematográfico"). Diga o que quer ver: "câmera mais lenta", "texto maior", "só uma cor".
+Sem palavra vaga de gosto ("deixa cARCKHÉtográfico"). Diga o que quer ver: "câmera mais lenta", "texto maior", "só uma cor".
 
 ## D5 · Uma imagem por cena
 ```text
