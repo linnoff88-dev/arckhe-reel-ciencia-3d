@@ -1,6 +1,6 @@
 # reel-ciencia-3d — “What if…?” science reels made entirely with code
 
-[![Science in code — 3D “What if…?” reels](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Science in code — 3D “What if…?” reels](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reel-ciencia-3d is a kit with a skill for Claude Code: it turns a question like 
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/en/**
 
 ## What it looks like
 
@@ -60,7 +60,7 @@ A “What if…?” question becomes a ~60-second vertical reel: a 3D world (Thr
 ## Install
 
 ```bash
-git clone https://github.com/linnoff88-dev/reel-ciencia-3d && cd reel-ciencia-3d
+git clone https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d && cd reel-ciencia-3d
 bash instalar.sh            # connects the skill to Claude Code/Codex and tests HyperFrames
 ```
 

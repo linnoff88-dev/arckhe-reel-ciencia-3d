@@ -18,7 +18,7 @@ Um só mundo 3D, com duas aparências dos mesmos objetos, trocadas pelo aparelho
 | Papel | Hex |
 |---|---|
 | Amarelo ARCKHÉ (único acento) | `#FACC15` (letra sobre ele: `#1A1206`) |
-| Fundo / painéis | `#0C0C10`, painel `rgba(12,12,16,.74)`, borda `rgba(156,195,230,.30)` |
+| Fundo / painéis | `#0a0a14`, painel `rgba(12,12,16,.74)`, borda `rgba(156,195,230,.30)` |
 | Texto | `#FFFFFF`; secundário `rgba(255,255,255,.78)` |
 | E SE — preenchimento | `#2B4462`, `#35557A` |
 | E SE — arestas e grade | `#C4E2FF` |

@@ -1,6 +1,6 @@
 # reel-ciencia-3d — reels de ciencia «¿Y si…?» hechos solo con código
 
-[![Ciencia en código — reels ¿Y si…? en 3D](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Ciencia en código — reels ¿Y si…? en 3D](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ reel-ciencia-3d es un kit con una skill para Claude Code: transforma una pregunt
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/es/**
 
 ## Cómo es
 
@@ -60,7 +60,7 @@ Una pregunta «¿Y si…?» se convierte en un reel vertical de ~60 s: un mundo 
 ## Instalar
 
 ```bash
-git clone https://github.com/linnoff88-dev/reel-ciencia-3d && cd reel-ciencia-3d
+git clone https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d && cd reel-ciencia-3d
 bash instalar.sh            # conecta la skill con Claude Code/Codex y prueba HyperFrames
 ```
 

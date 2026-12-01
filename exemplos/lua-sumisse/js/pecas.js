@@ -142,7 +142,7 @@ export function regua() {
 // ------------------------------------------------------------- textura da Lua cheia (amarela, com mares e crateras)
 export function texturaLua() {
   const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const g = c.getContext('2d'), r = rng(42);
-  g.fillStyle = '#FACC15'; g.fillRect(0, 0, 1024, 512);
+  g.fillStyle = '#6C67BD'; g.fillRect(0, 0, 1024, 512);
   // "mares" lunares (lado visível em u = 0,25, que fica para +z na esfera do three)
   const mares = [[760, 190, 70, 50], [700, 230, 60, 45], [810, 260, 55, 40], [730, 300, 80, 45], [650, 200, 40, 70], [840, 200, 45, 35], [770, 340, 40, 30]];
   g.fillStyle = 'rgba(176,128,8,.42)';

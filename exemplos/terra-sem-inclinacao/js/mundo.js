@@ -102,7 +102,7 @@ function marca(len, txt) {
 const altura = 2.3; // altura da pessoa (sombra = altura / tan(elevaçêo))
 const somb = (el) => altura / Math.tan(el * D2R);
 const mJun = marca(somb(90 - 30 - 23.4), 'JUN · HOJE'), mDez = marca(somb(90 - 30 + 23.4), 'DEZ · HOJE');
-const rotSemIncl = rotulo('SEM INCLINAÇêO · O ANO TODO', { tam: 40, largura: 2.9, cor: '#FACC15' });
+const rotSemIncl = rotulo('SEM INCLINAÇêO · O ANO TODO', { tam: 40, largura: 2.9, cor: '#6C67BD' });
 campo.add(rotSemIncl);
 
 // PORTO ALEGRE (cena 2) — orla do Guaíba ao fim da tarde, chaminé da Usina do Gasômetro
@@ -140,7 +140,7 @@ for (const [id, lat, lon, txt] of [['poa', -30.03, -51.23, 'PORTO ALEGRE'], ['ma
   pinos[id] = { p, l };
 }
 const rotEq = rotulo('EQUADOR', { tam: 36, largura: 1.3 }); rotEq.position.copy(noGlobo(2.5, -38, R * 1.02)); globoG.add(rotEq);
-const rotTrop = rotulo('TRÓPICOS → EQUADOR', { tam: 40, largura: 3.2, cor: '#FACC15' }); scene.add(rotTrop);
+const rotTrop = rotulo('TRÓPICOS → EQUADOR', { tam: 40, largura: 3.2, cor: '#6C67BD' }); scene.add(rotTrop);
 // estrelas (fixas, sem brilho)
 const estrelas = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(
   Array.from({ length: 2400 }, () => { const a = r() * Math.PI * 2, b = Math.acos(2 * r() - 1); return [Math.sin(b) * Math.cos(a) * 1800, Math.cos(b) * 1800, Math.sin(b) * Math.sin(a) * 1800]; }).flat(), 3)),
@@ -176,8 +176,8 @@ function cupula(lat, raio, rotJ, rotD, rotIgual) {
   const arcos = [new THREE.Mesh(new THREE.BufferGeometry(), matJ), new THREE.Mesh(new THREE.BufferGeometry(), matD)];
   arcos.forEach((a) => g.add(a));
   const bola = new THREE.Mesh(new THREE.SphereGeometry(raio * 0.05, 24, 12), new THREE.MeshBasicMaterial({ color: COR.amarelo })); g.add(bola);
-  const lJ = rotulo(rotJ, { tam: 44, largura: raio * 0.62 }), lD = rotulo(rotD, { tam: 44, largura: raio * 0.62, cor: '#FACC15' });
-  const lI = rotulo(rotIgual, { tam: 44, largura: raio * 0.9, cor: '#FACC15' });
+  const lJ = rotulo(rotJ, { tam: 44, largura: raio * 0.62 }), lD = rotulo(rotD, { tam: 44, largura: raio * 0.62, cor: '#6C67BD' });
+  const lI = rotulo(rotIgual, { tam: 44, largura: raio * 0.9, cor: '#6C67BD' });
   g.add(lJ, lD, lI);
   const pontos = (dec) => {
     const c = clamp(-Math.tan(lat * D2R) * Math.tan(dec * D2R), -1, 1), H0 = Math.acos(c);
@@ -224,7 +224,7 @@ const estaca = solido(new THREE.CylinderGeometry(0.08, 0.08, 3, 8), mat(0xbbbbbb
 const bola = solido(new THREE.SphereGeometry(0.35, 16, 8), mat(0xc8c8c8, COR.eseFill2)); bola.position.y = 3.2; polo.add(bola);
 for (let i = 0; i < 40; i++) { const b = solido(new THREE.DodecahedronGeometry(0.6 + r() * 1.6, 0), mat(0xe2eaf1, COR.eseFill2)); const a = r() * 6.28, d = 8 + r() * 50; b.position.set(Math.cos(a) * d, 0.2, Math.sin(a) * d); b.scale.y = 0.4; polo.add(b); }
 const trilhaSol = new THREE.Mesh(new THREE.TorusGeometry(180, 0.35, 6, 200), anelMat(COR.amarelo, 0.7)); trilhaSol.rotation.x = Math.PI / 2; trilhaSol.position.y = 2; polo.add(trilhaSol);
-const rotPolo = rotulo('O SOL RODA NO HORIZONTE', { tam: 44, largura: 6.4, cor: '#FACC15' }); polo.add(rotPolo);
+const rotPolo = rotulo('O SOL RODA NO HORIZONTE', { tam: 44, largura: 6.4, cor: '#6C67BD' }); polo.add(rotPolo);
 
 // JÚPITER (cena 7) — sozinho, sem comparaçêo de tamanho falsa
 const jup = new THREE.Group(); scene.add(jup);
@@ -238,7 +238,7 @@ const faixas = (() => {
 const jupiter = new THREE.Mesh(new THREE.SphereGeometry(3, 96, 48), new THREE.MeshStandardMaterial({ map: faixas, roughness: 0.95 })); jup.add(jupiter);
 const eixoJ = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 9, 8), anelMat(COR.amarelo, 1)); jup.add(eixoJ);
 const vertJ = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 9, 6), anelMat(0xffffff, 0.5)); jup.add(vertJ);
-const rotJ = rotulo('JÚPITER · 3°', { tam: 48, largura: 3.4, cor: '#FACC15' }); rotJ.position.set(0, 5.6, 0); jup.add(rotJ);
+const rotJ = rotulo('JÚPITER · 3°', { tam: 48, largura: 3.4, cor: '#6C67BD' }); rotJ.position.set(0, 5.6, 0); jup.add(rotJ);
 const rotJT = rotulo('TERRA HOJE · 23,4°', { tam: 40, largura: 3.0 }); rotJT.position.set(0, 4.85, 0); jup.add(rotJT);
 
 const GRUPOS = [campo, cidade, giro, anta, polo, jup];

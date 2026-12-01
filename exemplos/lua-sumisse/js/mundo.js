@@ -235,7 +235,7 @@ const cascaLinha = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.Sphe
 const setaLua = new THREE.Group(); scene.add(setaLua);
 { const haste = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 2.2, 10), anel(COR.amarelo, 1)); haste.position.y = 1.1; setaLua.add(haste);
   const ponta = new THREE.Mesh(new THREE.ConeGeometry(0.26, 0.6, 14), haste.material); ponta.position.y = 2.5; setaLua.add(ponta); }
-const rLuaSeta = rotulo('PARA A LUA', { tam: 46, largura: 2.6, cor: '#FACC15' }); scene.add(rLuaSeta);
+const rLuaSeta = rotulo('PARA A LUA', { tam: 46, largura: 2.6, cor: '#6C67BD' }); scene.add(rLuaSeta);
 const rExag = rotulo('MARÉ EXAGERADA PARA SE VER', { tam: 40, largura: 4.6 }); scene.add(rExag);
 const rSoSol = rotulo('SOBRA SÓ A MARÉ DO SOL', { tam: 44, largura: 4.4, cor: '#C4E2FF' }); scene.add(rSoSol);
 const pinoSL = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 8), anel(0xffffff, 1)); pinoSL.position.copy(noGlobo(-2.53, -44.3, R * 1.01)); terra.add(pinoSL);
@@ -247,7 +247,7 @@ const prumo = new THREE.Line(new THREE.BufferGeometry().setFromPoints([v3(0, -R 
 prumo.computeLineDistances(); scene.add(prumo);
 const orbita = new THREE.Line(new THREE.BufferGeometry().setFromPoints([v3(-R * 2.2, 0, 0), v3(R * 2.2, 0, 0)]), prumo.material); orbita.computeLineDistances(); scene.add(orbita);
 const leque = new THREE.Mesh(new THREE.CircleGeometry(R * 1.45, 48, 0, 1), new THREE.MeshBasicMaterial({ color: COR.eseLinha, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false })); scene.add(leque);
-const rGrau = rotulo('23°', { tam: 56, largura: 1.25, cor: '#FACC15' }); scene.add(rGrau);
+const rGrau = rotulo('23°', { tam: 56, largura: 1.25, cor: '#6C67BD' }); scene.add(rGrau);
 const rDebate = rotulo('QUANTO? AINDA SE DISCUTE', { tam: 44, largura: 5.0, cor: '#C4E2FF' }); scene.add(rDebate);
 const rIlus = rotulo('ILUSTRATIVO', { tam: 36, largura: 2.0 }); scene.add(rIlus);
 
@@ -270,8 +270,8 @@ const setaAfasta = new THREE.Group(); espaco.add(setaAfasta);
 { const h = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 3.2, 8), anel(COR.amarelo, 1)); h.position.y = 1.6; setaAfasta.add(h);
   const p = new THREE.Mesh(new THREE.ConeGeometry(0.55, 1.3, 12), h.material); p.position.y = 3.6; setaAfasta.add(p); }
 setaAfasta.position.copy(LUA_E.clone().multiplyScalar(1 + 1.9 / DIST)); setaAfasta.rotation.z = ANG - Math.PI / 2;
-const rTerraE = rotulo('TERRA', { tam: 46, largura: 1 }), rLuaE = rotulo('LUA', { tam: 46, largura: 1, cor: '#FACC15' });
-const rDist = rotulo('384.400 km', { tam: 50, largura: 1, cor: '#FACC15' }), rAfasta = rotulo('+3,8 cm/ano', { tam: 46, largura: 1, cor: '#FACC15' });
+const rTerraE = rotulo('TERRA', { tam: 46, largura: 1 }), rLuaE = rotulo('LUA', { tam: 46, largura: 1, cor: '#6C67BD' });
+const rDist = rotulo('384.400 km', { tam: 50, largura: 1, cor: '#6C67BD' }), rAfasta = rotulo('+3,8 cm/ano', { tam: 46, largura: 1, cor: '#6C67BD' });
 const rEscala = rotulo('TAMANHOS E DISTÂNCIA EM ESCALA', { tam: 40, largura: 1 });
 espaco.add(rTerraE, rLuaE, rDist, rAfasta, rEscala);
 // câmera final da cena: Terra perto do canto de baixo à esquerda, Lua à direita, abaixo dos aparelhos

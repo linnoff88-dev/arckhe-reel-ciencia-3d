@@ -5,25 +5,26 @@
      selector hrefs ../ and ../es/ (or ../en/), and images assets/ -> ../assets/. -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>reel-ciencia-3d — “What if…?” science reels made entirely with code</title>
 <meta name="description" content="Kit and skill for Claude Code: a “What if…?” question becomes a ~60-second vertical 3D reel (HyperFrames + Three.js), with a source for every number, local voice, and free rendering. 3 ready-to-use examples.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -54,7 +55,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -88,7 +89,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -126,7 +127,7 @@
     <a class="sec" href="#roadmap">Coming up</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/reel-ciencia-3d" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -142,7 +143,7 @@
         <a class="btn ghost" href="#exemplos">Watch the 3 reels</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Science through code — 3D What if…? reels with a source for every number"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Science through code — 3D What if…? reels with a source for every number"></figure>
   </div>
 </header>
 
@@ -155,7 +156,7 @@
   <span class="chip">What it is</span>
   <h2>Why code instead of AI video</h2>
   <p class="sub">Science requires exact numbers. A video generator gets labels wrong, changes the chart from one scene to the next, and every fix costs credits. With code, the number on screen is the one you entered.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner: sourced facts, 3D world, local voice, word-by-word captions, seamless loop, free rendering" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner: sourced facts, 3D world, local voice, word-by-word captions, seamless loop, free rendering" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📚 A source for every number</h3><p>Before animating, Claude writes <code>fatos.md</code> (in Portuguese). Without a source (NASA, NOAA, Navy, university), a number doesn’t make it onto the screen or into the voiceover. Original calculations are labeled CALCULATION.</p></div>
     <div class="card"><h3>🌍 3D world with two looks</h3><p>The same objects appear as today’s world and as a blue “technical blueprint” of the “what if” world. It includes a globe with real continents (Natural Earth) and just one warm color: yellow for the main subject.</p></div>
@@ -193,7 +194,7 @@
 <span class="k">ffmpeg</span> -version
 <span class="k">python3</span> -m pip install numpy
 <span class="k">npx</span> hyperframes doctor  <span class="c"># reports what is missing</span></pre></div>
-    <div class="card"><h3>Claude Code (or Codex)</h3><p><code>instalar.sh</code> connects the skill to both and tests the example.</p><pre><span class="k">git</span> clone https://github.com/linnoff88-dev/reel-ciencia-3d
+    <div class="card"><h3>Claude Code (or Codex)</h3><p><code>instalar.sh</code> connects the skill to both and tests the example.</p><pre><span class="k">git</span> clone https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d
 <span class="k">cd</span> reel-ciencia-3d
 <span class="k">bash</span> instalar.sh</pre></div>
     <div class="card"><h3>Local voice (optional)</h3><p><code>voz.py</code> uses Chatterbox (generates voice from about 15 seconds of your recorded voice) and Whisper (listens and marks the timing of each word), installed via <a href="https://github.com/linnoff88-dev/ARCKHÉvox" target="_blank" rel="noopener">ARCKHÉvox</a> (an open kit for local voice and transcription; follow its README, in Portuguese). Without them, use the <b>no-voice</b> path in step 3.</p><pre><span class="k">export</span> ARCKHÉVOX_DIR=<span class="s">~/ARCKHÉvox</span>          <span class="c"># Whisper + Chatterbox worker</span>
@@ -299,7 +300,7 @@
   <div class="wrap">
     <div class="pill">HyperFrames</div><div class="pill">Three.js</div><div class="pill">Chatterbox + Whisper</div><div class="pill">Natural Earth</div>
     <p style="margin-top:18px">reel-ciencia-3d · open and free content ·
-      <a href="https://github.com/linnoff88-dev/reel-ciencia-3d">linnoff88-dev/reel-ciencia-3d</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d">linnoff88-dev/reel-ciencia-3d</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

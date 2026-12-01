@@ -183,7 +183,7 @@ for (const [x, z, c, ry] of [[-4, 70, 0x3a6ea5, 0.4], [-2.8, 70.6, 0xe0b23a, 0.2
   const p = pessoa(c); p.position.set(x, 0, z); p.rotation.y = ry; bsb.add(p); gente.push(p);
 }
 const rotBsb = rotulo('BRASÍLIA · CONGRESSO NACIONAL', { tam: 44, largura: 30 }); rotBsb.position.set(22, 16, -92); bsb.add(rotBsb);
-const rotApaga = rotulo('12h08 · O CÉU APAGA', { tam: 44, largura: 34, cor: '#FACC15' }); rotApaga.position.set(0, 128, -160); bsb.add(rotApaga);
+const rotApaga = rotulo('12h08 · O CÉU APAGA', { tam: 44, largura: 34, cor: '#6C67BD' }); rotApaga.position.set(0, 128, -160); bsb.add(rotApaga);
 
 // estrelas (fixas, sem brilho)
 const estrelas = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(
