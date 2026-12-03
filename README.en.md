@@ -83,7 +83,7 @@ Rendering: R$ 0 (on your computer). Voice and music: R$ 0 (local). Claude: your 
 
 Kit code: MIT. three.js: MIT (`motor/lib/LICENSE-three.js.txt`). Continent outlines: Natural Earth (public domain). Sora, Inter, JetBrains Mono, and Montserrat fonts: SIL OFL (`motor/fontes/OFL.txt`). HyperFrames (Apache 2.0) and GSAP are downloaded by the tools.
 
-Made by ARCKHÉ — open, free content at [ARCKHÉ AI](https://ARCKHÉ AI).
+Made by ARCKHÉ — open, free content at [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
 
 ## Self-learning
 

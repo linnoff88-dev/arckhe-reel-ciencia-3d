@@ -83,7 +83,7 @@ Renderizado: R$ 0 (en tu computadora). Voz y música: R$ 0 (locales). Claude: tu
 
 Código del kit: MIT. three.js: MIT (`motor/lib/LICENSE-three.js.txt`). Contornos de los continentes: Natural Earth (dominio público). Fuentes Sora, Inter, JetBrains Mono, Montserrat: SIL OFL (`motor/fontes/OFL.txt`). HyperFrames (Apache 2.0) y GSAP se descargan con las herramientas.
 
-Hecho por ARCKHÉ — contenido abierto y gratuito en [ARCKHÉ AI](https://ARCKHÉ AI).
+Hecho por ARCKHÉ — contenido abierto y gratuito en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
 
 ## Aprendizaje propio
 
