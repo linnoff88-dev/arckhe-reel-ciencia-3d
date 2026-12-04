@@ -1,6 +1,6 @@
 # reel-ciencia-3d — reels de ciencia «¿Y si…?» hechos solo con código
 
-[![Ciencia en código — reels ¿Y si…? en 3D](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/es/)
+[![Ciencia en código — reels ¿Y si…? en 3D](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/)](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -65,7 +65,7 @@ bash instalar.sh            # conecta la skill con Claude Code/Codex y prueba Hy
 ```
 
 Necesitas: Node.js 22+, ffmpeg, Python 3 con numpy (`python3 -m pip install numpy`), Claude Code (o Codex). HyperFrames se descarga automáticamente la primera vez (`npx hyperframes doctor` indica qué falta).
-Voz local (opcional): `voz.py` usa Chatterbox (genera el habla a partir de ~15 s de tu voz) y Whisper (marca el tiempo de cada palabra), de [ARCKHÉvox](https://github.com/linnoff88-dev/ARCKHÉvox). Variables: `ARCKHÉVOX_DIR` (carpeta de ARCKHÉvox), `CHATTERBOX_PYTHON` (el Python del entorno de Chatterbox), `VC_VOZ=/ruta/tu-voz.wav`.
+Voz local (opcional): `voz.py` usa Chatterbox (genera el habla a partir de ~15 s de tu voz) y Whisper (marca el tiempo de cada palabra), de [ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-inemavox). Variables: `ARCKHÉVOX_DIR` (carpeta de ARCKHÉvox), `CHATTERBOX_PYTHON` (el Python del entorno de Chatterbox), `VC_VOZ=/ruta/tu-voz.wav`.
 Sin voz local: `python3 ferramentas/montar.py --projeto exemplos/<id> --sem-voz` estima el tiempo de cada palabra según el texto, y `mezcla.py --duracao <fin>` crea solo la música; el reel sale con subtítulos y música.
 
 Para renderizar un ejemplo listo:

@@ -143,7 +143,7 @@
         <a class="btn ghost" href="#exemplos">Ver los 3 reels</a>
       </div>
     </div>
-    <figure><img src="../assets/../capa/capa.png" alt="Banner: Ciencia en código: reels ¿Y si…? en 3D con fuente en cada dato"></figure>
+    <figure><img src="https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/" alt="Banner: Ciencia en código: reels ¿Y si…? en 3D con fuente en cada dato"></figure>
   </div>
 </header>
 
@@ -156,7 +156,7 @@
   <span class="chip">Qué es</span>
   <h2>Por qué código y no IA de video</h2>
   <p class="sub">La ciencia exige datos exactos. Un generador de video se equivoca en las etiquetas, cambia el gráfico de una escena a otra y cada corrección cuesta créditos. Con código, el dato que aparece en pantalla es el que escribiste.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner: hechos con fuentes, mundo 3D, voz local, subtítulos palabra por palabra, vuelve al inicio, renderizado gratis" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/guia/" alt="Banner: hechos con fuentes, mundo 3D, voz local, subtítulos palabra por palabra, vuelve al inicio, renderizado gratis" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📚 Fuente para cada dato</h3><p>Antes de animar, Claude escribe <code>fatos.md</code>. Sin fuente (NASA, NOAA, la Marina, una universidad), el dato no aparece en pantalla ni en la voz. Los cálculos propios se marcan como CÁLCULO.</p></div>
     <div class="card"><h3>🌍 Mundo 3D con dos apariencias</h3><p>Los mismos objetos aparecen como el mundo actual y como una «planta técnica» azul del mundo «¿y si…?». Hay un globo con los continentes reales (Natural Earth) y un solo color cálido: el amarillo del elemento principal.</p></div>
@@ -197,7 +197,7 @@
     <div class="card"><h3>Claude Code (o Codex)</h3><p><code>instalar.sh</code> conecta la skill con ambos y prueba el ejemplo.</p><pre><span class="k">git</span> clone https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d
 <span class="k">cd</span> reel-ciencia-3d
 <span class="k">bash</span> instalar.sh</pre></div>
-    <div class="card"><h3>Voz local (opcional)</h3><p><code>voz.py</code> usa Chatterbox (genera la voz a partir de ~15 s de una grabación tuya) y Whisper (escucha y marca el tiempo de cada palabra), instalados mediante <a href="https://github.com/linnoff88-dev/ARCKHÉvox" target="_blank" rel="noopener">ARCKHÉvox</a> (kit abierto de voz y transcripción local; sigue su README (en portugués)). Si no los tienes, usa el modo <b>sin voz</b> del paso 3.</p><pre><span class="k">export</span> ARCKHÉVOX_DIR=<span class="s">~/ARCKHÉvox</span>          <span class="c"># Whisper + worker de Chatterbox</span>
+    <div class="card"><h3>Voz local (opcional)</h3><p><code>voz.py</code> usa Chatterbox (genera la voz a partir de ~15 s de una grabación tuya) y Whisper (escucha y marca el tiempo de cada palabra), instalados mediante <a href="https://github.com/linnoff88-dev/arckhe-inemavox" target="_blank" rel="noopener">ARCKHÉvox</a> (kit abierto de voz y transcripción local; sigue su README (en portugués)). Si no los tienes, usa el modo <b>sin voz</b> del paso 3.</p><pre><span class="k">export</span> ARCKHÉVOX_DIR=<span class="s">~/ARCKHÉvox</span>          <span class="c"># Whisper + worker de Chatterbox</span>
 <span class="k">export</span> CHATTERBOX_PYTHON=<span class="s">~/miniconda3/envs/chatterbox/bin/python3</span>
 <span class="k">export</span> VC_VOZ=<span class="s">/ruta/tu-voz.wav</span>      <span class="c"># ~15 s limpios</span>
 <span class="k">export</span> VC_IDIOMA=<span class="s">es</span>                <span class="c"># idioma de la voz y la alineación (por defecto: pt)</span></pre></div>

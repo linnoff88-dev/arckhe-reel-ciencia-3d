@@ -65,7 +65,7 @@ bash instalar.sh            # liga a skill no Claude Code/Codex e testa o HyperF
 ```
 
 Precisa de: Node.js 22+, ffmpeg, Python 3 com numpy (`python3 -m pip install numpy`), Claude Code (ou Codex). O HyperFrames baixa sozinho na primeira vez (`npx hyperframes doctor` diz o que falta).
-Voz local (opcional): o `voz.py` usa o Chatterbox (gera a fala a partir de ~15 s da sua voz) e o Whisper (marca o tempo de cada palavra), do [arckhevox](https://github.com/linnoff88-dev/arckhevox). Variáveis: `ARCKHÉ AIVOX_DIR` (pasta do arckhevox), `CHATTERBOX_PYTHON` (o Python do ambiente do Chatterbox), `VC_VOZ=/caminho/sua-voz.wav`.
+Voz local (opcional): o `voz.py` usa o Chatterbox (gera a fala a partir de ~15 s da sua voz) e o Whisper (marca o tempo de cada palavra), do [arckhevox](https://github.com/linnoff88-dev/arckhe-reel-ciencia-3d). Variáveis: `ARCKHÉ AIVOX_DIR` (pasta do arckhevox), `CHATTERBOX_PYTHON` (o Python do ambiente do Chatterbox), `VC_VOZ=/caminho/sua-voz.wav`.
 Sem voz local: `python3 ferramentas/montar.py --projeto exemplos/<id> --sem-voz` estima o tempo de cada palavra pelo texto, e `mezcla.py --duracao <fim>` faz só a música; o reel sai com legenda e música.
 
 Para renderizar um exemplo pronto:
