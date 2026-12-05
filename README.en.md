@@ -65,7 +65,7 @@ bash instalar.sh            # connects the skill to Claude Code/Codex and tests 
 ```
 
 Requires: Node.js 22+, ffmpeg, Python 3 with numpy (`python3 -m pip install numpy`), Claude Code (or Codex). HyperFrames installs itself the first time (`npx hyperframes doctor` tells you what’s missing).
-Local voice (optional): `voz.py` uses Chatterbox (generates speech from ~15 s of your voice) and Whisper (timestamps every word), from [ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-inemavox). Variables: `ARCKHÉVOX_DIR` (ARCKHÉvox folder), `CHATTERBOX_PYTHON` (the Chatterbox environment’s Python), `VC_VOZ=/path/your-voice.wav`.
+Local voice (optional): `voz.py` uses Chatterbox (generates speech from ~15 s of your voice) and Whisper (timestamps every word), from [ARCKHÉvox](https://github.com/linnoff88-dev/arckhe-arckhevox). Variables: `ARCKHÉVOX_DIR` (ARCKHÉvox folder), `CHATTERBOX_PYTHON` (the Chatterbox environment’s Python), `VC_VOZ=/path/your-voice.wav`.
 Without local voice: `python3 ferramentas/montar.py --projeto exemplos/<id> --sem-voz` estimates the timing of every word from the text, and `mezcla.py --duracao <end>` makes only the music; the reel is rendered with captions and music.
 
 To render a ready-made example:
