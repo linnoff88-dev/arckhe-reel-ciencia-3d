@@ -81,7 +81,7 @@ Render: R$ 0 (no seu computador). Voz e música: R$ 0 (locais). Claude: o seu pl
 ## Licenças
 Código do kit: MIT. three.js: MIT (`motor/lib/LICENSE-three.js.txt`). Contornos dos continentes: Natural Earth (domínio público). Fontes Sora, Inter, JetBrains Mono, Montserrat: SIL OFL (`motor/fontes/OFL.txt`). HyperFrames (Apache 2.0) e GSAP são baixados pelas ferramentas.
 
-Feito pelo ARCKHÉ AI — conteúdo aberto e gratuito em [https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d).
+Feito pelo ARCKHÉ AI — conteúdo aberto e gratuito em [https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/](https://linnoff88-dev.github.io/arckhe-reel-ciencia-3d/).
 
 ## Self-learning
 Quando algo der errado ao usar o kit, anote a lição como uma linha no topo de `FALHAS.md`.
